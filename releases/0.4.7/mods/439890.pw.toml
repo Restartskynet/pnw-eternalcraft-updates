@@ -1,0 +1,12 @@
+name = "createaddition-1.7.2"
+filename = "createaddition-1.7.2.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha256"
+hash = "71e9c3ac39089e72c1e47a129a44e41eb55efc9534eecfdead8da8fb64313414"
+
+[update.curseforge]
+file-id = 9029800
+project-id = 439890
