@@ -1,0 +1,12 @@
+name = "ars_nouveau-1.21.1-5.13.5"
+filename = "ars_nouveau-1.21.1-5.13.5.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha256"
+hash = "f2cf7ea99cf4cb3db1aa4e02c9ef3cdc8aff6ee65eb992f7b560e99741c0b904"
+
+[update.curseforge]
+file-id = 9521184
+project-id = 401955

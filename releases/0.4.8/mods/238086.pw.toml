@@ -1,0 +1,12 @@
+name = "kubejs-neoforge-2101.7.2-build.381"
+filename = "kubejs-neoforge-2101.7.2-build.381.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha256"
+hash = "e4539156a6e93badf140d050306d2b4d7975037541b3c51f746cf78bf6fe14a2"
+
+[update.curseforge]
+file-id = 9396059
+project-id = 238086

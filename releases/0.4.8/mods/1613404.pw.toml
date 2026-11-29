@@ -1,0 +1,12 @@
+name = "alexscaves-2.0.4"
+filename = "alexscaves-2.0.4.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha256"
+hash = "7cae30601554c8a6c6dcfa649ad59cb0a28a39080141cf648a7b881db2afbfec"
+
+[update.curseforge]
+file-id = 9585102
+project-id = 1613404
