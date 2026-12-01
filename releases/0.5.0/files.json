@@ -1,0 +1,2170 @@
+{
+  "version": "0.5.0",
+  "mods": [
+    {
+      "filename": "journeymap-neoforge-1.21.1-6.0.9.jar",
+      "algorithm": "sha256",
+      "hash": "9bd7734542233d5281750572f17a9258449e826650c081e9a67dc426262c2fde",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 32274,
+      "file": 8923668,
+      "sha256": "9bd7734542233d5281750572f17a9258449e826650c081e9a67dc426262c2fde"
+    },
+    {
+      "filename": "MouseTweaks-neoforge-mc1.21-2.26.1.jar",
+      "algorithm": "sha256",
+      "hash": "68e6f4201c5de97b77929a7215c9552495696ca6a3bf3ae4eacc34e135f6cc8b",
+      "side": "client",
+      "provider": "curseforge",
+      "project": 60089,
+      "file": 5637846,
+      "sha256": "68e6f4201c5de97b77929a7215c9552495696ca6a3bf3ae4eacc34e135f6cc8b"
+    },
+    {
+      "filename": "cookingforblockheads-neoforge-1.21.1-21.1.24.jar",
+      "algorithm": "sha256",
+      "hash": "ccf2e9de8130dec5642f841e76c2a684822d867b7eb26855b0f1c6d4f31e8419",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 231484,
+      "file": 8404453,
+      "sha256": "ccf2e9de8130dec5642f841e76c2a684822d867b7eb26855b0f1c6d4f31e8419"
+    },
+    {
+      "filename": "defaultoptions-neoforge-1.21.1-21.1.4.jar",
+      "algorithm": "sha256",
+      "hash": "dd1fa2d26dde6560291cb47baf4012198420932fd8167348a795e3c49e552ffe",
+      "side": "client",
+      "provider": "curseforge",
+      "project": 232131,
+      "file": 6804664,
+      "sha256": "dd1fa2d26dde6560291cb47baf4012198420932fd8167348a795e3c49e552ffe"
+    },
+    {
+      "filename": "trashslot-neoforge-1.21.1-21.1.8.jar",
+      "algorithm": "sha256",
+      "hash": "2e100b094c1cc2c75b9972d00e738e118df911e553879570757f65bf0e81708b",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 235577,
+      "file": 7884479,
+      "sha256": "2e100b094c1cc2c75b9972d00e738e118df911e553879570757f65bf0e81708b"
+    },
+    {
+      "filename": "kubejs-neoforge-2101.7.2-build.381.jar",
+      "algorithm": "sha256",
+      "hash": "e4539156a6e93badf140d050306d2b4d7975037541b3c51f746cf78bf6fe14a2",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 238086,
+      "file": 9396059,
+      "sha256": "e4539156a6e93badf140d050306d2b4d7975037541b3c51f746cf78bf6fe14a2"
+    },
+    {
+      "filename": "jei-1.21.1-neoforge-19.70.0.469.jar",
+      "algorithm": "sha256",
+      "hash": "9ab82d9bdbc8d9a08b80bc2023e1d886f6335b92f937d3afac878c9ea995dc33",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 238222,
+      "file": 9393327,
+      "sha256": "9ab82d9bdbc8d9a08b80bc2023e1d886f6335b92f937d3afac878c9ea995dc33"
+    },
+    {
+      "filename": "refinedstorage-neoforge-2.0.9.jar",
+      "algorithm": "sha256",
+      "hash": "a1947e315ee8e4f1d4c552aecc14cb977272bee1895340558f222fa5596fe9f8",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 243076,
+      "file": 8211701,
+      "sha256": "a1947e315ee8e4f1d4c552aecc14cb977272bee1895340558f222fa5596fe9f8"
+    },
+    {
+      "filename": "Quark-4.1-489.jar",
+      "algorithm": "sha512",
+      "hash": "7ca043eb92385cd56ffc3da33448026e6326fe7c30c3bdc5a36ece70ec858572bb40780055d6b8b6c3259beba66973de3d0047c6156aac46a334dea6eddf3055",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 243121,
+      "file": 9804438,
+      "sha256": "bd7e38bc3ea20b9643b93868bfd1b0dac7673974e7f698395a6183a9c8af651b"
+    },
+    {
+      "filename": "waystones-neoforge-1.21.1-21.1.46.jar",
+      "algorithm": "sha256",
+      "hash": "ca76a4457160e8353b1f013a21ab377b264141f466d84ec8952a123058b8af78",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 245755,
+      "file": 8969751,
+      "sha256": "ca76a4457160e8353b1f013a21ab377b264141f466d84ec8952a123058b8af78"
+    },
+    {
+      "filename": "appleskin-neoforge-mc1.21-3.0.9.jar",
+      "algorithm": "sha256",
+      "hash": "38b48dd6231341c9f964ce6e42c57ec866c6cc8f72bec938390a59bafb3922df",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 248787,
+      "file": 7854442,
+      "sha256": "38b48dd6231341c9f964ce6e42c57ec866c6cc8f72bec938390a59bafb3922df"
+    },
+    {
+      "filename": "Controlling-neoforge-1.21.1-19.0.5.jar",
+      "algorithm": "sha256",
+      "hash": "cc525fb6b030d9e4d33176983f278919e17b33935e2ca568929bdfa98f2b44a0",
+      "side": "client",
+      "provider": "curseforge",
+      "project": 250398,
+      "file": 6368976,
+      "sha256": "cc525fb6b030d9e4d33176983f278919e17b33935e2ca568929bdfa98f2b44a0"
+    },
+    {
+      "filename": "mowziesmobs-1.21.1-1.8.2.jar",
+      "algorithm": "sha512",
+      "hash": "ab10d2f759df613d5094bac26c5a8bbe144786699018f7e4ae027fc4a86632aa7f96206f2c8be9970338eadef42539614a19b41d0d70b6216c3ed1c4c4421f0a",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 250498,
+      "file": 7760267,
+      "sha256": "b8e7e39fb6430326de7fbb193db56588ee8bd04d0054527924fe588f37131e4f"
+    },
+    {
+      "filename": "torchmaster-neoforge-1.21.1-21.1.13.jar",
+      "algorithm": "sha256",
+      "hash": "661afe53647ef687d3d970e5df7b53107d94d080671e25317f67cb02b4349cba",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 254268,
+      "file": 8949981,
+      "sha256": "661afe53647ef687d3d970e5df7b53107d94d080671e25317f67cb02b4349cba"
+    },
+    {
+      "filename": "aether-1.21.1-1.5.10-neoforge.jar",
+      "algorithm": "sha256",
+      "hash": "b19386301560a017a458e9790a7b59999e270f93010def0b61e7cbe4c8630dbf",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 255308,
+      "file": 7043502,
+      "sha256": "b19386301560a017a458e9790a7b59999e270f93010def0b61e7cbe4c8630dbf"
+    },
+    {
+      "filename": "Mekanism-1.21.1-10.7.19.85.jar",
+      "algorithm": "sha256",
+      "hash": "004dbc9f3106f4d192aeaa1ee1190dd16ec9ca8059ed3d093b80034f4c574f43",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 268560,
+      "file": 7904058,
+      "sha256": "004dbc9f3106f4d192aeaa1ee1190dd16ec9ca8059ed3d093b80034f4c574f43"
+    },
+    {
+      "filename": "Placebo-1.21.1-9.9.4.jar",
+      "algorithm": "sha256",
+      "hash": "d8952c019d6e54befe37155bc9876985ec57bf73dd33872115c7a65ac6bceba0",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 283644,
+      "file": 9153039,
+      "sha256": "d8952c019d6e54befe37155bc9876985ec57bf73dd33872115c7a65ac6bceba0"
+    },
+    {
+      "filename": "Patchouli-1.21.1-93-NEOFORGE.jar",
+      "algorithm": "sha256",
+      "hash": "959af52ed6640c316c3a8469203420be4aeea11ad6603890ba83bf48f5d9f993",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 306770,
+      "file": 7730942,
+      "sha256": "959af52ed6640c316c3a8469203420be4aeea11ad6603890ba83bf48f5d9f993"
+    },
+    {
+      "filename": "forbidden_arcanus-1.21.1-2.6.2.jar",
+      "algorithm": "sha256",
+      "hash": "b6a37ddceb2d1a4260f2463983c4c24f0835244de4bdcb040027dca89d70772d",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 309858,
+      "file": 9308904,
+      "sha256": "b6a37ddceb2d1a4260f2463983c4c24f0835244de4bdcb040027dca89d70772d"
+    },
+    {
+      "filename": "curios-neoforge-9.5.1+1.21.1.jar",
+      "algorithm": "sha256",
+      "hash": "a45df2125c26219974aba7507ffc9afe7b83acc941a386af3faacb1cc0056fde",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 309927,
+      "file": 6529130,
+      "sha256": "a45df2125c26219974aba7507ffc9afe7b83acc941a386af3faacb1cc0056fde"
+    },
+    {
+      "filename": "artifacts-neoforge-13.2.5.jar",
+      "algorithm": "sha256",
+      "hash": "e36a929420a0a616abdb28f5bbbdb866a426aa3bb78d1b39bc1183927c101ce6",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 312353,
+      "file": 8791899,
+      "sha256": "e36a929420a0a616abdb28f5bbbdb866a426aa3bb78d1b39bc1183927c101ce6"
+    },
+    {
+      "filename": "Apotheosis-1.21.1-8.9.0.jar",
+      "algorithm": "sha256",
+      "hash": "23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 313970,
+      "file": 8993983,
+      "sha256": "23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e"
+    },
+    {
+      "filename": "ftb-chunks-neoforge-2101.1.24.jar",
+      "algorithm": "sha256",
+      "hash": "4fd569936a0dc966e114d92d98277baec6c9b8337b215a30648b63f9cb860a1f",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 314906,
+      "file": 9594476,
+      "sha256": "4fd569936a0dc966e114d92d98277baec6c9b8337b215a30648b63f9cb860a1f"
+    },
+    {
+      "filename": "Jade-1.21.1-NeoForge-15.10.6.jar",
+      "algorithm": "sha256",
+      "hash": "276f1f65a20d04f536989c4f311949d770b52c440c23c2b904a08860f3c93810",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 324717,
+      "file": 8591319,
+      "sha256": "276f1f65a20d04f536989c4f311949d770b52c440c23c2b904a08860f3c93810"
+    },
+    {
+      "filename": "create-1.21.1-6.0.10.jar",
+      "algorithm": "sha256",
+      "hash": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 328085,
+      "file": 7963363,
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    },
+    {
+      "filename": "cloth-config-15.0.140-neoforge.jar",
+      "algorithm": "sha256",
+      "hash": "65e722e0d98431a07c45f8bdd8d529a217cc8c175fde1740248bd5c1b4f3c0d4",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 348521,
+      "file": 5729127,
+      "sha256": "65e722e0d98431a07c45f8bdd8d529a217cc8c175fde1740248bd5c1b4f3c0d4"
+    },
+    {
+      "filename": "kotlinforforge-5.12.0-all.jar",
+      "algorithm": "sha256",
+      "hash": "095aed94f21b4e55895b21ea957750ae3ab829fbcfc6d3c66a3489f5f1128d46",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 351264,
+      "file": 8335665,
+      "sha256": "095aed94f21b4e55895b21ea957750ae3ab829fbcfc6d3c66a3489f5f1128d46"
+    },
+    {
+      "filename": "guardvillagers-2.4.12-1.21.1.jar",
+      "algorithm": "sha512",
+      "hash": "2b25eaace0b7ec4ca09ad9c428bd3ee64567bc540bf03e21231b098498a4f95f9f02da5161841e8ec48eabce6e64b49b59995d13a4cebf4efd49feb0dca1e13e",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 360203,
+      "file": 8767509,
+      "sha256": "aab03d59216bd931a05434b2527e0d5b7641793bd0178a9958100579c4f11407"
+    },
+    {
+      "filename": "lootr-neoforge-1.21.1-1.11.38.127.jar",
+      "algorithm": "sha256",
+      "hash": "5c74de4709d1c13b25880fdd241a89d5d9f331346d20edc76f80ccd4d99dc66c",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 361276,
+      "file": 8968561,
+      "sha256": "5c74de4709d1c13b25880fdd241a89d5d9f331346d20edc76f80ccd4d99dc66c"
+    },
+    {
+      "filename": "fancymenu_neoforge_3.10.0_MC_1.21.1.jar",
+      "algorithm": "sha512",
+      "hash": "d587f00d9f858bad11152e3e934011ed2ee2f3e914aaf71ba6f460305ce40e8b7b205e534577bf20b4e66adb2d40d8fbf174b3ec3447bf20a8ae857536b92f4a",
+      "side": "client",
+      "provider": "curseforge",
+      "project": 367706,
+      "file": 9537151,
+      "sha256": "a89df9c340ddf9d1873f1af914fa2bd71673bba87e7a357439588eebab6b74b9"
+    },
+    {
+      "filename": "blueprint-1.21.1-8.2.0.jar",
+      "algorithm": "sha512",
+      "hash": "0b523c2d53a56676286ddd13adbe65b1a24f5af6040dbec6af9a38cc535b7ba2531a1879afb7a496c407683eacbfbed22701053861a5fd12271b08ac93239db4",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 382216,
+      "file": 8819375,
+      "sha256": "698b2e901e371202a583c1057fa50bb7b2415a359263b37dc8e62d3b73ea8a74"
+    },
+    {
+      "filename": "geckolib-neoforge-1.21.1-4.9.3.jar",
+      "algorithm": "sha256",
+      "hash": "20a1995e4074f387ff549e2c57ea79dd7d41ee83c6afb9dd6a6e840e592d1c47",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 388172,
+      "file": 8893490,
+      "sha256": "20a1995e4074f387ff549e2c57ea79dd7d41ee83c6afb9dd6a6e840e592d1c47"
+    },
+    {
+      "filename": "sodium-neoforge-0.8.13+mc1.21.1.jar",
+      "algorithm": "sha256",
+      "hash": "575d187b15328d7bddd8a9b1bee64333c22c14735f5780ec49eac0cd5503c08d",
+      "side": "client",
+      "provider": "curseforge",
+      "project": 394468,
+      "file": 8756580,
+      "sha256": "575d187b15328d7bddd8a9b1bee64333c22c14735f5780ec49eac0cd5503c08d"
+    },
+    {
+      "filename": "FarmersDelight-1.21.1-1.3.4.jar",
+      "algorithm": "sha256",
+      "hash": "139ad7696462c89c03eea463f805abffa552526c5dadaadae221dd9624cb197c",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 398521,
+      "file": 8765184,
+      "sha256": "139ad7696462c89c03eea463f805abffa552526c5dadaadae221dd9624cb197c"
+    },
+    {
+      "filename": "ars_nouveau-1.21.1-5.13.5.jar",
+      "algorithm": "sha256",
+      "hash": "f2cf7ea99cf4cb3db1aa4e02c9ef3cdc8aff6ee65eb992f7b560e99741c0b904",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 401955,
+      "file": 9521184,
+      "sha256": "f2cf7ea99cf4cb3db1aa4e02c9ef3cdc8aff6ee65eb992f7b560e99741c0b904"
+    },
+    {
+      "filename": "ftb-library-neoforge-2101.1.39.jar",
+      "algorithm": "sha256",
+      "hash": "ca64bd1b5f335406900f74eeafacea5a3580a3933d61de6b6600a64eb12a9a95",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 404465,
+      "file": 9350706,
+      "sha256": "ca64bd1b5f335406900f74eeafacea5a3580a3933d61de6b6600a64eb12a9a95"
+    },
+    {
+      "filename": "ftb-teams-neoforge-2101.1.12.jar",
+      "algorithm": "sha256",
+      "hash": "b3f33436070b7ae4a706280561f1d2f1d1eb1a089cb13ec9851e99646165aed2",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 404468,
+      "file": 9434081,
+      "sha256": "b3f33436070b7ae4a706280561f1d2f1d1eb1a089cb13ec9851e99646165aed2"
+    },
+    {
+      "filename": "konkrete_neoforge_1.9.9_MC_1.21.jar",
+      "algorithm": "sha512",
+      "hash": "378bd12e3c32329abbae5cd514e1d1cc2a3cc3a45979fedb1d4e4c0a6732bdcf4b7d1bf7f7a112074bf288957edf86152c9c090a27d1d5de84a9a7825d3d6511",
+      "side": "client",
+      "provider": "curseforge",
+      "project": 410295,
+      "file": 5453385,
+      "sha256": "791c5538751dd3015ef3a2ce92d98719e1a28a48ebbd817b78506771256654cd"
+    },
+    {
+      "filename": "supplementaries-1.21.1-4.1.1-neoforge.jar",
+      "algorithm": "sha256",
+      "hash": "84c06d5ab1a5dc205f62b489d0914f23808633b39b6ac94f9c3e3ba0c2e2f265",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 412082,
+      "file": 9600719,
+      "sha256": "84c06d5ab1a5dc205f62b489d0914f23808633b39b6ac94f9c3e3ba0c2e2f265"
+    },
+    {
+      "filename": "voicechat-neoforge-1.21.1-2.6.22.jar",
+      "algorithm": "sha256",
+      "hash": "63116a4d21bd57221482d971dd85822f7c723c210b60411670cdb0aa26873cac",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 416089,
+      "file": 8601207,
+      "sha256": "63116a4d21bd57221482d971dd85822f7c723c210b60411670cdb0aa26873cac"
+    },
+    {
+      "filename": "rhino-2101.2.8-build.91.jar",
+      "algorithm": "sha256",
+      "hash": "1d53d962aa4dac54bcbb4f998c1845980cf194318f1d6b1580ea6ac15cce5ef3",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 416294,
+      "file": 8463898,
+      "sha256": "1d53d962aa4dac54bcbb4f998c1845980cf194318f1d6b1580ea6ac15cce5ef3"
+    },
+    {
+      "filename": "valhelsia_core-neoforge-1.21.1-1.1.5.jar",
+      "algorithm": "sha256",
+      "hash": "8364c248ea4b8975327bc6cc36478ecdc1567110a6c8a47ce6b43e648edd1127",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 416935,
+      "file": 6296775,
+      "sha256": "8364c248ea4b8975327bc6cc36478ecdc1567110a6c8a47ce6b43e648edd1127"
+    },
+    {
+      "filename": "GatewaysToEternity-1.21.1-5.1.0.jar",
+      "algorithm": "sha256",
+      "hash": "5e4f87781e045e67492c0589b1062504df76ca33215ab0358fc8e4a1be5efac5",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 417802,
+      "file": 6926284,
+      "sha256": "5e4f87781e045e67492c0589b1062504df76ca33215ab0358fc8e4a1be5efac5"
+    },
+    {
+      "filename": "architectury-13.0.12-neoforge.jar",
+      "algorithm": "sha512",
+      "hash": "286127f99708d1e2723e1dcc9104ebcab258f04db92040fc2394e5b7faf36d731ef3b84e592d94ec0d0f7f899eca84f806b1e012223da4894d4d8af5030ffe0f",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 419699,
+      "file": 9608861,
+      "sha256": "aa558d884c9d35399bf5471e042d6be30c32e4a1cf0a5d06a4480ad49dba3ac0"
+    },
+    {
+      "filename": "TreeChop-1.21.1-neoforge-0.19.3.jar",
+      "algorithm": "sha256",
+      "hash": "2a5ec9cca187b4a031e9dd7e5eec8d0872f7d2bc355d88bda633021fa7eb71b0",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 421377,
+      "file": 6254465,
+      "sha256": "2a5ec9cca187b4a031e9dd7e5eec8d0872f7d2bc355d88bda633021fa7eb71b0"
+    },
+    {
+      "filename": "sophisticatedbackpacks-1.21.1-3.26.21.2249.jar",
+      "algorithm": "sha256",
+      "hash": "a1b865474155922e3a9e83fc02aa32db968d43d35b2ef31b1fc50537f8536bf5",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 422301,
+      "file": 9524812,
+      "sha256": "a1b865474155922e3a9e83fc02aa32db968d43d35b2ef31b1fc50537f8536bf5"
+    },
+    {
+      "filename": "ferritecore-7.0.3-neoforge.jar",
+      "algorithm": "sha256",
+      "hash": "d87ea28262715ebff45b8a82d493e6b468e7a4521bc021df5d88302196d030a8",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 429235,
+      "file": 7524151,
+      "sha256": "d87ea28262715ebff45b8a82d493e6b468e7a4521bc021df5d88302196d030a8"
+    },
+    {
+      "filename": "createaddition-1.7.2.jar",
+      "algorithm": "sha256",
+      "hash": "71e9c3ac39089e72c1e47a129a44e41eb55efc9534eecfdead8da8fb64313414",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 439890,
+      "file": 9029800,
+      "sha256": "71e9c3ac39089e72c1e47a129a44e41eb55efc9534eecfdead8da8fb64313414"
+    },
+    {
+      "filename": "iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
+      "algorithm": "sha256",
+      "hash": "60d5f8bf52f25e9986440f4a4270a6bd986d9cff994510e1108ac1547063b314",
+      "side": "client",
+      "provider": "curseforge",
+      "project": 455508,
+      "file": 8242804,
+      "sha256": "60d5f8bf52f25e9986440f4a4270a6bd986d9cff994510e1108ac1547063b314"
+    },
+    {
+      "filename": "moonlight-1.21.1-3.8.3-neoforge.jar",
+      "algorithm": "sha256",
+      "hash": "d487a1101ab90998f5b4a2bceca42789e85a45c25700556de49fb9a2d2a11bd0",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 499980,
+      "file": 9519534,
+      "sha256": "d487a1101ab90998f5b4a2bceca42789e85a45c25700556de49fb9a2d2a11bd0"
+    },
+    {
+      "filename": "drippyloadingscreen_neoforge_3.1.5_MC_1.21.1.jar",
+      "algorithm": "sha256",
+      "hash": "f1fcb6cf3cbc7a6055fed0912bf284a7c455a0830de42460943fc5e130072759",
+      "side": "client",
+      "provider": "curseforge",
+      "project": 511770,
+      "file": 8552907,
+      "sha256": "f1fcb6cf3cbc7a6055fed0912bf284a7c455a0830de42460943fc5e130072759"
+    },
+    {
+      "filename": "domum-ornamentum-1.0.231-main.jar",
+      "algorithm": "sha256",
+      "hash": "04c0c902bdbcbd48e38bee5a323907ae0b7b7db4ff4a3e4da7c45334b65610a1",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 527361,
+      "file": 7789217,
+      "sha256": "04c0c902bdbcbd48e38bee5a323907ae0b7b7db4ff4a3e4da7c45334b65610a1"
+    },
+    {
+      "filename": "balm-neoforge-1.21.1-21.0.67.jar",
+      "algorithm": "sha256",
+      "hash": "eaae887582a67a02f55a970ec2d7353f1886a99924ed6144aa4d898266606c34",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 531761,
+      "file": 9406246,
+      "sha256": "eaae887582a67a02f55a970ec2d7353f1886a99924ed6144aa4d898266606c34"
+    },
+    {
+      "filename": "owo-lib-neoforge-0.12.15.6-beta.1+1.21.jar",
+      "algorithm": "sha256",
+      "hash": "5fc306ad3d42e1dc26812f2df856e7c232376405caab6af4f5aaffe89cd2b256",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 532610,
+      "file": 9215303,
+      "sha256": "5fc306ad3d42e1dc26812f2df856e7c232376405caab6af4f5aaffe89cd2b256"
+    },
+    {
+      "filename": "framework-neoforge-1.21.1-0.13.11.jar",
+      "algorithm": "sha256",
+      "hash": "429ea90a162d7c25c1463ee60979e4d7b1ddb525d9384a3a2a2f45d70bda03f5",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 549225,
+      "file": 7530361,
+      "sha256": "429ea90a162d7c25c1463ee60979e4d7b1ddb525d9384a3a2a2f45d70bda03f5"
+    },
+    {
+      "filename": "L_Ender's Cataclysm 1.21.1-3.33.jar",
+      "algorithm": "sha256",
+      "hash": "371956d0c2e3b56729ee93b955e936875d210e372fe734cdb74326d89ef79875",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 551586,
+      "file": 8931182,
+      "sha256": "371956d0c2e3b56729ee93b955e936875d210e372fe734cdb74326d89ef79875"
+    },
+    {
+      "filename": "justzoom_neoforge_3.1.0_MC_1.21.1.jar",
+      "algorithm": "sha256",
+      "hash": "636885577b2ec47b10abeb62d0f35d5b2267c88ed5c43ed7ea9b3955858cb314",
+      "side": "client",
+      "provider": "curseforge",
+      "project": 561885,
+      "file": 9325459,
+      "sha256": "636885577b2ec47b10abeb62d0f35d5b2267c88ed5c43ed7ea9b3955858cb314"
+    },
+    {
+      "filename": "idas-1.14.0-1.21.1-neoforge.jar",
+      "algorithm": "sha256",
+      "hash": "36df60a527352005bbffd851e1e29bd31ab5e6404d5396dda67cf17bc38dd0af",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 605375,
+      "file": 9804397,
+      "sha256": "36df60a527352005bbffd851e1e29bd31ab5e6404d5396dda67cf17bc38dd0af"
+    },
+    {
+      "filename": "sophisticatedcore-1.21.1-1.5.35.2473.jar",
+      "algorithm": "sha256",
+      "hash": "c255cfaca1a939932f622ad3c934a0c379b371fa193b0d06ee3f81a723148e64",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 618298,
+      "file": 9578162,
+      "sha256": "c255cfaca1a939932f622ad3c934a0c379b371fa193b0d06ee3f81a723148e64"
+    },
+    {
+      "filename": "sophisticatedstorage-1.21.1-1.6.18.2229.jar",
+      "algorithm": "sha256",
+      "hash": "a263cfe0abafea3dd495cd6c7e6fd3c14b5070c35b63960d00c7e58081f4f987",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 619320,
+      "file": 9578283,
+      "sha256": "a263cfe0abafea3dd495cd6c7e6fd3c14b5070c35b63960d00c7e58081f4f987"
+    },
+    {
+      "filename": "t_and_t-fabric-neoforge-1.13.11.jar",
+      "algorithm": "sha512",
+      "hash": "7464b1556250ceee25b4b531e07f65568c98a9d26f97232c1f6016be63ff243891de8283e072981deb968ea7d8b83bdc1579ee842b6b792446f4c26a43af4b62",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 626761,
+      "file": 8657120,
+      "sha256": "270fc0d1c99e54bc15f43d64bdaac60a90cb896efc357af624988e677136440f"
+    },
+    {
+      "filename": "Galosphere-1.21.1-1.5.4-Neoforge.jar",
+      "algorithm": "sha512",
+      "hash": "a5f49118bbf055210f82cd50e32a6827929ea03aebfabb252cbe882f4503318fac2f4703e14a938e9bbbeb8d391bc7792b4c0dd71623b90919252f3994117a60",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 631098,
+      "file": 8211172,
+      "sha256": "5bf826affa07c45a1c6f2829f6079cfe6297d2da3142bce907722bab4987b7f6"
+    },
+    {
+      "filename": "bettercombat-neoforge-2.4.0+1.21.1.jar",
+      "algorithm": "sha256",
+      "hash": "0446e9faa98b764ba010ac31e337d14ac96bbb2fbfeff9b599e1efd510dfde5a",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 639842,
+      "file": 8430183,
+      "sha256": "0446e9faa98b764ba010ac31e337d14ac96bbb2fbfeff9b599e1efd510dfde5a"
+    },
+    {
+      "filename": "player-animation-lib-forge-2.0.4+1.21.1.jar",
+      "algorithm": "sha256",
+      "hash": "dbe5de45f5cd60c0e5e47af14e6d564534a98456e973cf670cb881f6938eee92",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 658587,
+      "file": 7389814,
+      "sha256": "dbe5de45f5cd60c0e5e47af14e6d564534a98456e973cf670cb881f6938eee92"
+    },
+    {
+      "filename": "regions-unexplored-0.6.3-neoforge-21.1.jar",
+      "algorithm": "sha512",
+      "hash": "744b7c37cfc7613c0c5f8507a309f61adcb117ab4ac1c572ea7b167fa7bc64d6ab0096ef7a1f0be7d33c0614cf01f76b88f25cf35936040938930c82c8f42501",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 659110,
+      "file": 9252522,
+      "sha256": "e7f2edd7bab869c2e566b1b251ea54c6b95834205276bf3a302859d72d9d0c9b"
+    },
+    {
+      "filename": "simplyswords-neoforge-1.70.2-1.21.1.jar",
+      "algorithm": "sha256",
+      "hash": "5e75bd66ea489079d60c9c1ed98762550fbc0bee88cd7af399f17bbeb56608c3",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 659887,
+      "file": 8746001,
+      "sha256": "5e75bd66ea489079d60c9c1ed98762550fbc0bee88cd7af399f17bbeb56608c3"
+    },
+    {
+      "filename": "tectonic-3.0.28-neoforge-21.1.jar",
+      "algorithm": "sha512",
+      "hash": "e07b9cb54f078b7bf74c925c5cebd6643f0b4c210b8f94474e68659b69468ece7d61432f70eafe7abaa1dfa798e4638aad297987c121dc127588c2623b7f7a81",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 686836,
+      "file": 8855043,
+      "sha256": "cf188c70e7dd94f6e3a81cef9fe99f1151f13217809f7576aaedb0c3e6547ae1"
+    },
+    {
+      "filename": "create-enchantment-industry-2.5.4b.jar",
+      "algorithm": "sha256",
+      "hash": "0230b4dfa5af59bc91aef6a26f13165aeeec7026969ce39c823fc3d198e2241d",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 688768,
+      "file": 9104664,
+      "sha256": "0230b4dfa5af59bc91aef6a26f13165aeeec7026969ce39c823fc3d198e2241d"
+    },
+    {
+      "filename": "resourcefulconfig-neoforge-1.21-3.0.11.jar",
+      "algorithm": "sha512",
+      "hash": "8e4ccc37732b3f5190e7e98df34dbc1339fe614494fcabf1aeaeab9ad8e5993522964b51be31882000c08c48a6d0096b5458364415bb81f2b2b775a7daf2eb87",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 714059,
+      "file": 6467772,
+      "sha256": "25b4f3502d25c535004acd4a9420272fff01d2f1e2df352239fec93fdab005d4"
+    },
+    {
+      "filename": "Oreganized 5.4.5+mc1.21.1.jar",
+      "algorithm": "sha512",
+      "hash": "dbdce794fd577d70bdf231c69d071731ff234c829eebf01c2b06ec36127603eef4a77f2756a55ff1cae05858dbd6d18893ba9dc6975d845c428972bc87d4effb",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 769203,
+      "file": 9595241,
+      "sha256": "0808f5b46bb31ae57c1632a6a4a99ab5e714bc8f571627d0dbca6f93243ef307"
+    },
+    {
+      "filename": "modernfix-neoforge-5.27.27+mc1.21.1.jar",
+      "algorithm": "sha256",
+      "hash": "7010aae2e837122fe8dabd5932358e2ba334fcbc62ca6530cb1cb00402d2c63b",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 790626,
+      "file": 9309399,
+      "sha256": "7010aae2e837122fe8dabd5932358e2ba334fcbc62ca6530cb1cb00402d2c63b"
+    },
+    {
+      "filename": "integrated_api-neoforge-1.21.1-1.10.0.jar",
+      "algorithm": "sha256",
+      "hash": "8480e2e224036e9a29f42583d4ef2b71e9cf1d9a6f38e812fdd362f328f22b70",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 817709,
+      "file": 9804296,
+      "sha256": "8480e2e224036e9a29f42583d4ef2b71e9cf1d9a6f38e812fdd362f328f22b70"
+    },
+    {
+      "filename": "betterarcheology-neoforge-1.21.1-1.3.7.jar",
+      "algorithm": "sha512",
+      "hash": "f58b90f597208e0d1bb9b165ce6e911b5e25d079b4d0b2d1eea810193a2236bf604ed7b38a77f41499311755fef20bd120363e76939a2f1a7acc9bd8a21cf619",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 835687,
+      "file": 8447628,
+      "sha256": "a3ea64785a294b4dc7530cf104f625143ebff1327b51d346cfbd2ea23f5c3111"
+    },
+    {
+      "filename": "deep_aether-1.21.1-1.1.5.1.jar",
+      "algorithm": "sha256",
+      "hash": "0f55ad970715bb933344e785b2c35a7354dfba25ffd426c0b68921d08bbe0ce5",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 852465,
+      "file": 7843283,
+      "sha256": "0f55ad970715bb933344e785b2c35a7354dfba25ffd426c0b68921d08bbe0ce5"
+    },
+    {
+      "filename": "irons_spellbooks-1.21.1-3.16.3.jar",
+      "algorithm": "sha256",
+      "hash": "13d644474ddba4f8478b4ce68294687fd509c994b3f344a224142b102dbe6f73",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 855414,
+      "file": 8680204,
+      "sha256": "13d644474ddba4f8478b4ce68294687fd509c994b3f344a224142b102dbe6f73"
+    },
+    {
+      "filename": "cristellib-neoforge-1.21.1-3.1.7.jar",
+      "algorithm": "sha512",
+      "hash": "6d21ceb6cd91e63a248251ded3812208ed5ea4f36abb11e8c6e16aa119a95b0e714f59ec7689ae1b1248c9831e5e3e63aa681aa7dfa9b220d93741118466cbd6",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 856996,
+      "file": 8241767,
+      "sha256": "11e05dbc97bd3fe1790bd6361747240e314c1dbf40b590ea20cc691dc8396c38"
+    },
+    {
+      "filename": "Searchables-neoforge-1.21.1-1.0.2.jar",
+      "algorithm": "sha256",
+      "hash": "ca193f0c69033d8f709f9e073a7c1ef4ea46714e5c2f94eb23ace12781c6aa68",
+      "side": "client",
+      "provider": "curseforge",
+      "project": 858542,
+      "file": 5831692,
+      "sha256": "ca193f0c69033d8f709f9e073a7c1ef4ea46714e5c2f94eb23ace12781c6aa68"
+    },
+    {
+      "filename": "amendments-1.21-2.3.1-neoforge.jar",
+      "algorithm": "sha256",
+      "hash": "ac3cdde90252d76f5580e71f0ee58d9ad454133d592adec0355f26f878c34ef0",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 896746,
+      "file": 9827599,
+      "sha256": "ac3cdde90252d76f5580e71f0ee58d9ad454133d592adec0355f26f878c34ef0"
+    },
+    {
+      "filename": "refurbished_furniture-neoforge-1.21.1-1.0.22.jar",
+      "algorithm": "sha256",
+      "hash": "953a7840261eb79959769a97caa60cba2ee141700a4cbe208825268327136bdf",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 897116,
+      "file": 7473565,
+      "sha256": "953a7840261eb79959769a97caa60cba2ee141700a4cbe208825268327136bdf"
+    },
+    {
+      "filename": "ApothicAttributes-1.21.1-2.11.0.jar",
+      "algorithm": "sha256",
+      "hash": "17c42bb6dd5c0d820fe090e1bb5959578cd5ab7b70caf98a2a59b319fcc7e1ba",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 898963,
+      "file": 9006294,
+      "sha256": "17c42bb6dd5c0d820fe090e1bb5959578cd5ab7b70caf98a2a59b319fcc7e1ba"
+    },
+    {
+      "filename": "lithostitched-1.8.1-neoforge-21.1.jar",
+      "algorithm": "sha512",
+      "hash": "6c02b8b269269d5aa84cb03bf824a1b5d52838e806c2fec8727eb4049925592dac9bb65c996858751fbb722f22ac59c4be09860e1f01e8f7b97c95be3faf7a57",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 936015,
+      "file": 9170709,
+      "sha256": "e0da669fa5facc61a09b9b7bae21b322993de1fcd1eb05787adffb7309598cca"
+    },
+    {
+      "filename": "melody_neoforge_1.0.10_MC_1.21.jar",
+      "algorithm": "sha512",
+      "hash": "3bd96b851a65fa95d92d051851e6a7a415927f718fcb05f0dfb5983eb3ca54edfb842ea85f1497e1b3510b5884181b8f9c6080d2b15642ceadac695011c00ec1",
+      "side": "client",
+      "provider": "curseforge",
+      "project": 938643,
+      "file": 5453382,
+      "sha256": "6b973a4564703c531fc0eae09db08b07a38091e0a743c687b8d2049457e84871"
+    },
+    {
+      "filename": "TerraBlender-neoforge-1.21.1-4.1.0.8.jar",
+      "algorithm": "sha256",
+      "hash": "edb34c388fe17ea88d0a7fd11174bbf8ae8f28a4c8ce886f1bf9a5cf0ebc36b8",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 940057,
+      "file": 6054947,
+      "sha256": "edb34c388fe17ea88d0a7fd11174bbf8ae8f28a4c8ce886f1bf9a5cf0ebc36b8"
+    },
+    {
+      "filename": "Zeta-1.1-41.jar",
+      "algorithm": "sha512",
+      "hash": "a2953ae352d94a62a5d1f0a68cf858611eed2434ce66225aa85ad7720deda2264955a9152bd71a3fb78fda9063cf61cfe842c2068969d082bc70d39c6ab9af5b",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 968868,
+      "file": 9804404,
+      "sha256": "b33193ef4fb9ee7a66c45ab9b3d6e0ec2210f7acdd4442122a862ae5d61e3060"
+    },
+    {
+      "filename": "ApothicSpawners-1.21.1-1.4.0.jar",
+      "algorithm": "sha256",
+      "hash": "f0cbc52ad606997789c36fac94ae651ab7e2e21c841e26a952c64041cad9cdbe",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 986583,
+      "file": 8469405,
+      "sha256": "f0cbc52ad606997789c36fac94ae651ab7e2e21c841e26a952c64041cad9cdbe"
+    },
+    {
+      "filename": "lionfishapi-3.1.jar",
+      "algorithm": "sha256",
+      "hash": "aeebf0692650afbbc78259c0d4e3d5b7edf037707e8ae5d56045066d83a19cf6",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 1001614,
+      "file": 8345326,
+      "sha256": "aeebf0692650afbbc78259c0d4e3d5b7edf037707e8ae5d56045066d83a19cf6"
+    },
+    {
+      "filename": "fzzy_config-0.7.7+fix1+1.21+neoforge.jar",
+      "algorithm": "sha256",
+      "hash": "414782aba00502349da192c1affcd4cbaf653119ec26605453f1b0690b3f8cc5",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 1005914,
+      "file": 9326327,
+      "sha256": "414782aba00502349da192c1affcd4cbaf653119ec26605453f1b0690b3f8cc5"
+    },
+    {
+      "filename": "uranus-2.4.1-bugfix-1.21.1-neoforge.jar",
+      "algorithm": "sha256",
+      "hash": "2f98db9e0fed13aad87340beaff185e95c9d56ee27cdf1d111346b91a5725a69",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 1010827,
+      "file": 8587525,
+      "sha256": "2f98db9e0fed13aad87340beaff185e95c9d56ee27cdf1d111346b91a5725a69"
+    },
+    {
+      "filename": "YungsBetterMineshafts-1.21.1-NeoForge-5.1.1.jar",
+      "algorithm": "sha256",
+      "hash": "5625930dfb3240820d6e4ecf55fff0c39f70ce782fad117a4d418251184c7be0",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 1015096,
+      "file": 5812193,
+      "sha256": "5625930dfb3240820d6e4ecf55fff0c39f70ce782fad117a4d418251184c7be0"
+    },
+    {
+      "filename": "YungsApi-1.21.1-NeoForge-5.1.9.jar",
+      "algorithm": "sha256",
+      "hash": "375e0b2f988ab4f5bde182166c0f0b102377adc8f823660c24ade08b0b3cde56",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 1015100,
+      "file": 8894736,
+      "sha256": "375e0b2f988ab4f5bde182166c0f0b102377adc8f823660c24ade08b0b3cde56"
+    },
+    {
+      "filename": "YungsBetterStrongholds-1.21.1-NeoForge-5.1.3.jar",
+      "algorithm": "sha256",
+      "hash": "a9cab2fc01538368862365691f7d215309801aed0b390351681b6b60a1db7b58",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 1015105,
+      "file": 6272264,
+      "sha256": "a9cab2fc01538368862365691f7d215309801aed0b390351681b6b60a1db7b58"
+    },
+    {
+      "filename": "YungsBetterDungeons-1.21.1-NeoForge-5.1.4.jar",
+      "algorithm": "sha256",
+      "hash": "61816c3b7c9d92c6b44f93dce87ceb0a22827f20285d5d9c4d10d519d734de04",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 1015112,
+      "file": 5954804,
+      "sha256": "61816c3b7c9d92c6b44f93dce87ceb0a22827f20285d5d9c4d10d519d734de04"
+    },
+    {
+      "filename": "YungsBetterDesertTemples-1.21.1-NeoForge-4.1.5.jar",
+      "algorithm": "sha256",
+      "hash": "2c3191ad447092cc7873a06e92f16bd3e2ff9dc31e93268b8893d06dd89e1fd6",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 1015114,
+      "file": 6276955,
+      "sha256": "2c3191ad447092cc7873a06e92f16bd3e2ff9dc31e93268b8893d06dd89e1fd6"
+    },
+    {
+      "filename": "YungsBetterOceanMonuments-1.21.1-NeoForge-4.1.2.jar",
+      "algorithm": "sha256",
+      "hash": "cdcf8fe0e08c75261048d43c6ed4898972d23e096dd04a2524c136f06416ab02",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 1015115,
+      "file": 5924487,
+      "sha256": "cdcf8fe0e08c75261048d43c6ed4898972d23e096dd04a2524c136f06416ab02"
+    },
+    {
+      "filename": "YungsBetterNetherFortresses-1.21.1-NeoForge-3.1.5.jar",
+      "algorithm": "sha256",
+      "hash": "5450a64a7036237f449496837e08f3e5b3aa1d7974a10df43944172def75d8ff",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 1015118,
+      "file": 6606621,
+      "sha256": "5450a64a7036237f449496837e08f3e5b3aa1d7974a10df43944172def75d8ff"
+    },
+    {
+      "filename": "YungsBetterJungleTemples-1.21.1-NeoForge-3.1.2.jar",
+      "algorithm": "sha256",
+      "hash": "a0d57b78c7a1891796f342b1f09c214bc27bedf0a3a894f029dfdb2db9f813d0",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 1015123,
+      "file": 5924482,
+      "sha256": "a0d57b78c7a1891796f342b1f09c214bc27bedf0a3a894f029dfdb2db9f813d0"
+    },
+    {
+      "filename": "YungsBetterEndIsland-1.21.1-NeoForge-3.1.2.jar",
+      "algorithm": "sha256",
+      "hash": "8005f1ea798d09fc05dad07a21ed1f393a523a718197cdbd37b1ce6d9a17e4a4",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 1015127,
+      "file": 6300968,
+      "sha256": "8005f1ea798d09fc05dad07a21ed1f393a523a718197cdbd37b1ce6d9a17e4a4"
+    },
+    {
+      "filename": "YungsBetterWitchHuts-1.21.1-NeoForge-4.1.1.jar",
+      "algorithm": "sha256",
+      "hash": "888b1e6d1ada21982a75abfb4afb040c9bc2cc68777ec5fcd1199b978e3d4f8d",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 1015144,
+      "file": 5812532,
+      "sha256": "888b1e6d1ada21982a75abfb4afb040c9bc2cc68777ec5fcd1199b978e3d4f8d"
+    },
+    {
+      "filename": "visual_keybinder-1.21.1-0.1.13-neoforge.jar",
+      "algorithm": "sha256",
+      "hash": "e6d5e7deb72c16fecb46e49d5fd03949ae58b4a0b34fa1279bd94b36fbf0c167",
+      "side": "client",
+      "provider": "curseforge",
+      "project": 1020759,
+      "file": 8055151,
+      "sha256": "e6d5e7deb72c16fecb46e49d5fd03949ae58b4a0b34fa1279bd94b36fbf0c167"
+    },
+    {
+      "filename": "IceAndFireCE-2.2.2-1.21.1-neoforge.jar",
+      "algorithm": "sha256",
+      "hash": "4bcca1d73585254924bc95b1b0e3a5dea692a6c2c415ad35cbe92d810fc2c1cb",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 1040076,
+      "file": 9784982,
+      "sha256": "4bcca1d73585254924bc95b1b0e3a5dea692a6c2c415ad35cbe92d810fc2c1cb"
+    },
+    {
+      "filename": "ApothicEnchanting-1.21.1-1.6.4.jar",
+      "algorithm": "sha256",
+      "hash": "aff9837f45c1c981d47a9e60b780c37a151ef881937faf5f72092895104c8bbb",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 1063926,
+      "file": 9095862,
+      "sha256": "aff9837f45c1c981d47a9e60b780c37a151ef881937faf5f72092895104c8bbb"
+    },
+    {
+      "filename": "jupiter-2.3.6-1.21.1-neoforge.jar",
+      "algorithm": "sha256",
+      "hash": "9eb66f3f45e3193e4e1dfc26bdf881c2a5424e7c16956d6d4d06eb1cd12b30d3",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 1072905,
+      "file": 7704602,
+      "sha256": "9eb66f3f45e3193e4e1dfc26bdf881c2a5424e7c16956d6d4d06eb1cd12b30d3"
+    },
+    {
+      "filename": "integrated_cataclysm-1.0.6+1.21.1-neoforge.jar",
+      "algorithm": "sha256",
+      "hash": "18b71fc9f2cc2541e1f63dcd5862519fc433c6d7270f397e7afd4e08c56c1f1c",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 1164949,
+      "file": 7808552,
+      "sha256": "18b71fc9f2cc2541e1f63dcd5862519fc433c6d7270f397e7afd4e08c56c1f1c"
+    },
+    {
+      "filename": "integrated_aether-1.0.0-1.21.1-neoforge.jar",
+      "algorithm": "sha256",
+      "hash": "313b7cc99ef980eca90b317e57bd2e76b7c966beba9959feec97674eaba60f0c",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 1170826,
+      "file": 9834106,
+      "sha256": "313b7cc99ef980eca90b317e57bd2e76b7c966beba9959feec97674eaba60f0c"
+    },
+    {
+      "filename": "integrated_simply_swords-1.4.0+1.21.1-neoforge.jar",
+      "algorithm": "sha256",
+      "hash": "6cc6ae2c3d18a1970e1d29cf6f0c4cd700619d32caa787f725cb22cd552e3da6",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 1176760,
+      "file": 8166735,
+      "sha256": "6cc6ae2c3d18a1970e1d29cf6f0c4cd700619d32caa787f725cb22cd552e3da6"
+    },
+    {
+      "filename": "CreateDragonsPlus-1.11.9.jar",
+      "algorithm": "sha256",
+      "hash": "37f05a6775bbe811fe8c2833fa6289a1c704d0b25bdd5f239d343a5c6f62ed8a",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 1216624,
+      "file": 8900055,
+      "sha256": "37f05a6775bbe811fe8c2833fa6289a1c704d0b25bdd5f239d343a5c6f62ed8a"
+    },
+    {
+      "filename": "IDA_v2.1.3-1.21.1.jar",
+      "algorithm": "sha512",
+      "hash": "d6b5923deaeeb5641e7422a87c2337d9f25ba131f6d5bc912093ac08ca5b62524e82d05345c8bd6a3046323077e38794d0e93138432bc4b25f4c4f453fbb2cf2",
+      "side": "both",
+      "provider": "modrinth",
+      "project": "uG4njWFR",
+      "file": "j4MR65ap",
+      "sha256": "f4d0923b3238f6fad9a77f3faec02a30b9f5a357b73a3bd554a6e9594dfd56a0",
+      "curseforge_project": 1325457,
+      "curseforge_file": 9015554
+    },
+    {
+      "filename": "alexsmobs-1.22.17.jar",
+      "algorithm": "sha512",
+      "hash": "9f57f20693bb187c54f6d68dc34592b87d0e55a5a4628ad097b0aa39afe165f4a834b83b6590d803e64bac0b1230a8f46369bfe45851a3cc964cf3d88f235277",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 1415721,
+      "file": 7528193,
+      "sha256": "6e502855f79e4c9f2a11d560a9b88a3ab295aa378c44b0f0a0dd95f95d0301a6"
+    },
+    {
+      "filename": "citadel-1.21.1-2.7.6.jar",
+      "algorithm": "sha512",
+      "hash": "81fd425d8910da30d9ce130213e518ed3acf6d6b63c98396668126e17f99f4d8e17348de7f6147ed3639ca59a3d3d79e1f0d78937972732fda04b7ac8a886547",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 1415723,
+      "file": 7982052,
+      "sha256": "9e12468c49e5a95b7adbf22b3b4d05bc55565989b89c40b985cd73bdfe63c3c2"
+    },
+    {
+      "filename": "wunderlib-21.0.11.jar",
+      "algorithm": "sha512",
+      "hash": "05e70d969d52d4c970d2914d767cce30f083cd1a2ce25c38da222435946d43074d2b998b611d6a867c90401c88e6305505c6ffb91543af9015ff35c3d53f76eb",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 1422273,
+      "file": 9172421,
+      "sha256": "2f39302b8da949195ffc57d07d0668f867c8ba9f2874bb6eef0bdd1e9fed9ba4"
+    },
+    {
+      "filename": "bclib-21.0.30.jar",
+      "algorithm": "sha512",
+      "hash": "d7200f2d9b1abc774b589499d38096a5264c4195606774e986f03ffc98e84328d91cfaf8c3d9d63f81c72634fbd3879257d76c8ef7c1d7b3a38a1160454a70a2",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 1422283,
+      "file": 9750272,
+      "sha256": "4b6f9afd5fc47783dc2a699d1c7b3cde78fb6fe641d9a33ccc552d4862ca43ca"
+    },
+    {
+      "filename": "worldweaver-21.0.32.jar",
+      "algorithm": "sha512",
+      "hash": "2e5c6d4ad688e67e34718b81d61d1d680a3b5a651345e985669c8d91f0fe3b11161ef36eff113499beb39cae3f69f01b0608ad560a74f95786500145293290c6",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 1422284,
+      "file": 9750251,
+      "sha256": "12025b63a463559cf7d46eba087d8759f5f12ed5f03f864616f33771127095bc"
+    },
+    {
+      "filename": "BetterNether-21.0.31.jar",
+      "algorithm": "sha512",
+      "hash": "2970ff14a82994a7f2c3d30be2040ffe806bbcecb4ba80db86a982d09b2ab07ae1b6b226673eee348098d72fdf5c4106eeae2bf70fc31064d2d0a28cab5a6893",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 1422293,
+      "file": 9750384,
+      "sha256": "c78b57f69c6384cea8ab1925ce51b7c9ca63797120ea2c6db40e0c89c23f93f3"
+    },
+    {
+      "filename": "BetterEnd-21.0.40.jar",
+      "algorithm": "sha256",
+      "hash": "eac11ac3da2a0ada321e12d72329aef6d69c4d8305820fbe131842ef09f669f8",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 1422294,
+      "file": 9750314,
+      "sha256": "eac11ac3da2a0ada321e12d72329aef6d69c4d8305820fbe131842ef09f669f8"
+    },
+    {
+      "filename": "SimplyTooltips-neoforge-0.1.5.jar",
+      "algorithm": "sha256",
+      "hash": "fdac367da1c5243ac5225f00f831b786817452ee9fa6a7f4acd99ec819b0f2b7",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 1475755,
+      "file": 8715141,
+      "sha256": "fdac367da1c5243ac5225f00f831b786817452ee9fa6a7f4acd99ec819b0f2b7"
+    },
+    {
+      "filename": "irons_lib-1.21.1-2.3.0.jar",
+      "algorithm": "sha256",
+      "hash": "578d9ebfad529c0587efab2690bb469811f3a0a3593064c74263fdf909449f39",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 1492763,
+      "file": 9328060,
+      "sha256": "578d9ebfad529c0587efab2690bb469811f3a0a3593064c74263fdf909449f39"
+    },
+    {
+      "filename": "alexscaves-2.0.4.jar",
+      "algorithm": "sha256",
+      "hash": "7cae30601554c8a6c6dcfa649ad59cb0a28a39080141cf648a7b881db2afbfec",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 1613404,
+      "file": 9585102,
+      "sha256": "7cae30601554c8a6c6dcfa649ad59cb0a28a39080141cf648a7b881db2afbfec"
+    },
+    {
+      "filename": "integrated_patches v1.2.0-1.21.1.jar",
+      "algorithm": "sha512",
+      "hash": "e8a9a696ea372e620bfee2f1f3e61b32b3025e898193fec513a84a0f30a244b9404a1fb31cc5117faaea3510a3f4e6e4ecb44ffa251c04744944cea0d0ea8d37",
+      "side": "both",
+      "provider": "modrinth",
+      "project": "Yysh5NsL",
+      "file": "IFnJrqmy",
+      "sha256": "ef4a0e61dc034f7e48606f53216b8641eb903f5694cc804f8b6ec0c645199ac3",
+      "curseforge_project": 1690092,
+      "curseforge_file": 8995436
+    },
+    {
+      "filename": "gravesaccessories-neoforge-1.21.1-0.2.0.jar",
+      "algorithm": "sha256",
+      "hash": "1c7d13f3a30c1f78f4853b87f5ffe00ca4a8212ac79e007f790514ed69b35ebb",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 1777371,
+      "file": 9391303,
+      "sha256": "1c7d13f3a30c1f78f4853b87f5ffe00ca4a8212ac79e007f790514ed69b35ebb"
+    },
+    {
+      "filename": "lootr_more_compat-1.21.1-neoforge-1.0.0.jar",
+      "algorithm": "sha256",
+      "hash": "4deeca876192da3d27496d6cf91bb2814edf5c4550e541d1009b5d92dedbc34a",
+      "side": "both",
+      "provider": "curseforge",
+      "project": 1829744,
+      "file": 9805188,
+      "sha256": "4deeca876192da3d27496d6cf91bb2814edf5c4550e541d1009b5d92dedbc34a"
+    },
+    {
+      "filename": "BetterF3-11.0.3-NeoForge-1.21.1.jar",
+      "algorithm": "sha512",
+      "hash": "59c36a882669399dce2110db42df05e8fe935a2e1194c4bac49abffc3129b2e19373dfe3c4a3d2f8b22f21b1d66ad8cbd653944ce0a71ae05d3d65528d1b7514",
+      "side": "client",
+      "provider": "modrinth",
+      "project": "8shC1gFX",
+      "file": "maXNB1dn",
+      "sha256": "1a97b6ca5c81b3b18d653f403929908e3b48bb1bdb6e8bd8559f89cf0294dc26"
+    },
+    {
+      "filename": "PlayerRevive_NEOFORGE_v2.1.3_mc1.21.1.jar",
+      "algorithm": "sha512",
+      "hash": "ef3e117f1c1cddb4d42d506d1d58dca6e058aecad77f53e5626019691abfb224858aa2fe668af5cc0f9f879d311162517c10883379e5fcc7d4578dde0a9e4d97",
+      "side": "both",
+      "provider": "modrinth",
+      "project": "ABIMzABM",
+      "file": "WkALsK2l",
+      "sha256": "1699b7e1767b6b41a1e7a40241c67de0d82432d3052a70e8d8f3ee3d3f9568fa"
+    },
+    {
+      "filename": "watut-neoforge-1.21.0-1.2.7.jar",
+      "algorithm": "sha512",
+      "hash": "b96bd6146344a86e4ad45fd4c274a15f0e146bcc13747940f8b9f0ea21c8ea8bca4d005444f2bf8082f29ec7ad1ce03507764ddfbdda64ac9284d8ac400b44c5",
+      "side": "both",
+      "provider": "modrinth",
+      "project": "AtB5mHky",
+      "file": "uWr2aTW9",
+      "sha256": "b1aac4b9832e16439ee86f27814f7b6a42f2f6bea0ea6949dfffffcd0599d88c"
+    },
+    {
+      "filename": "mcw-roofs-2.3.2-mc1.21.1neoforge.jar",
+      "algorithm": "sha512",
+      "hash": "c0e82a3d0a3ab2f2fac5fb0bdd7c7c228f084feaa816540d3d9524f341c8b108c3bb1afecadae2e8118e6c93f0e73280c62da1af4349aca87b6aa337e5e22ae4",
+      "side": "both",
+      "provider": "modrinth",
+      "project": "B8jaH3P1",
+      "file": "jiXRXiSt",
+      "sha256": "25c79def993a24b05b0f8494ee9417717d469bc000d5ed7c219b47dcc3b3e9c8"
+    },
+    {
+      "filename": "chipped-neoforge-1.21.1-4.0.2.jar",
+      "algorithm": "sha512",
+      "hash": "f3083b01267e7c674c4b42f45a317c93ee7723443cba2051fe5bc593638b533b0fe90699e2101661c934dff458eab693cce4e188533bfe977778c249563a2fa5",
+      "side": "both",
+      "provider": "modrinth",
+      "project": "BAscRYKm",
+      "file": "eqVowbGc",
+      "sha256": "18ac6fd6b30db4922ccc6ee8bea5b113f69587505b7529834f37ace506427291"
+    },
+    {
+      "filename": "mcw-mcwwindows-2.4.2-mc1.21.1neoforge.jar",
+      "algorithm": "sha512",
+      "hash": "7628aa390a689a211013e5856cca1c695729b1faa7e20da16fa1f8a3822d5b569631829e91222caa8f1b27c4a7d28ab49110502551551216de2fb471b6f2549f",
+      "side": "both",
+      "provider": "modrinth",
+      "project": "C7I0BCni",
+      "file": "rQUE4LCz",
+      "sha256": "8970c40ec622edd34c9b055226b403af08ab441c77303a6dc625ae18005f8184"
+    },
+    {
+      "filename": "resourcefullib-neoforge-1.21-3.0.12.jar",
+      "algorithm": "sha512",
+      "hash": "a9d20e345faa9bcb297bd95ac9524205834804d1bb13518397dd4f7f62b352b08c3339ee7f7870d3669078ceeb33d5c31ea527aecce4b31d62ec1ff7d8b562c8",
+      "side": "both",
+      "provider": "modrinth",
+      "project": "G1hIVOrD",
+      "file": "x99nCLTm",
+      "sha256": "5e36f2c69de008dc5795f730c84ab767688f15c810944b585485349a0c911261"
+    },
+    {
+      "filename": "mcw-bridges-3.1.2-mc1.21.1neoforge.jar",
+      "algorithm": "sha512",
+      "hash": "e98e476324229564132288f0a59bfcc897cff4cda7d12fe218563ca48d382d880662375687c69d1b4619144262ae09cbef130f4330474d8eacd37a21e8e9afb4",
+      "side": "both",
+      "provider": "modrinth",
+      "project": "GURcjz8O",
+      "file": "aQ7rY7ng",
+      "sha256": "070b817d3282760d9789b22ce13779613c8b558e02012fd5884d343175d88fd9"
+    },
+    {
+      "filename": "mcw-mcwfences-1.2.1-mc1.21.1neoforge.jar",
+      "algorithm": "sha512",
+      "hash": "9bf496a8db8c6074ab32374042ae15e87fe87d897e21de29d459556fa8d7d0e73f2718f28a0236181cfb3c1bc66c776b4d079f0a7084696ad490275ab1b9eb6e",
+      "side": "both",
+      "provider": "modrinth",
+      "project": "GmwLse2I",
+      "file": "jVdb0r4W",
+      "sha256": "e4b0e5a5b67decc2285e71f017fb4f60284796fa0838de3edeaf6b7cb0395735"
+    },
+    {
+      "filename": "coolrain-1.21.1-NeoForge-1.0.2.jar",
+      "algorithm": "sha512",
+      "hash": "bd463f60ac2ab9f22bc7b7c35656e3e174b2db5bde95f3c7d404b07f085bdbd550774e9bf7ff81310a0f4eea5348398d2a8f617a1d1644db6e38c8eb83245328",
+      "side": "client",
+      "provider": "modrinth",
+      "project": "IgftU6Mn",
+      "file": "SwSSfJQQ",
+      "sha256": "8c2c6070b41509b68a5b32fe0881a9d21393bd737d58aa6b45c7d96e2ae66fec"
+    },
+    {
+      "filename": "PresenceFootsteps-1.21.1-1.12.0-beta.1-1.21NeoForge.jar",
+      "algorithm": "sha512",
+      "hash": "a3726621e16dc4724ac62e60c329490025df54c5f545ae26fb867b5ac5daa19cba7620d06fcbb451528b1d9368481f8e410545cd4730f73b7a2f6f21b1b589bf",
+      "side": "client",
+      "provider": "modrinth",
+      "project": "JIEwmDVI",
+      "file": "f3SxKzof",
+      "sha256": "ded9ea8677f407cbf280b0ee33866ae70859a7c476ef0f60fd35a9be2ee9b91a"
+    },
+    {
+      "filename": "butchercraft-2.6.5.jar",
+      "algorithm": "sha512",
+      "hash": "85d761f865e39d80a1746f1e75d26da75bc7ff5f3b647555877adadd65acbd75f4577d731208a72bd7846796e0bde515e1612f824d034a96d3c26d43bba572ee",
+      "side": "both",
+      "provider": "modrinth",
+      "project": "MT2Xm0ih",
+      "file": "zv719GLo",
+      "sha256": "04012924618c2321355de5c4ffb2fe40870a3bc31148ca83329a8705cbcb3f29"
+    },
+    {
+      "filename": "CreativeCore_NEOFORGE_v2.13.56_mc1.21.1.jar",
+      "algorithm": "sha512",
+      "hash": "d74fd6ce38cd353ef2f67f8def10483cf2e6a63d4f7a2e2ade56e16d213102a289c78c102a9f842c0772bd2497be5ea029ff1ddff798463ae1692bcef497f263",
+      "side": "both",
+      "provider": "modrinth",
+      "project": "OsZiaDHq",
+      "file": "addF5vig",
+      "sha256": "51f7bacd997e7821bf927a96939c901dd3b8f6d5310fda672dc01140a6192da9"
+    },
+    {
+      "filename": "puzzleslib-v21.1.66-mc1.21.1+neoforge.jar",
+      "algorithm": "sha512",
+      "hash": "d265016586d39d7e0ac63b064fcad6fd64df79ce885ae81aa1d7a51ba32b4c6849c4b3021b563667eb392599512fe193adfa52b40d99a101ab411dd0b5c5d484",
+      "side": "client",
+      "provider": "modrinth",
+      "project": "QAGBst4M",
+      "file": "kmN5PWk9",
+      "sha256": "cb02de7e1d4a133746ec7b43a64eddc2cb621122cdc49e134a15272f456c31f2"
+    },
+    {
+      "filename": "mcw-mcwpaths-1.1.1-mc1.21.1neoforge.jar",
+      "algorithm": "sha512",
+      "hash": "8a7bc0100e57369fdcfbb65164fdf97cd7f6a931882d0f63aae15fd3db8975a78cc8734f34f640a5790dddaca5883d8e97117e7966dab50de479b1a8f3662678",
+      "side": "both",
+      "provider": "modrinth",
+      "project": "VRLhWB91",
+      "file": "tlymsxUG",
+      "sha256": "f04b51518f75c8a7d5fe1be5589dbcb8a7b0d4f67373ca903578804d971b1286"
+    },
+    {
+      "filename": "corpse-neoforge-1.21.1-1.1.22.jar",
+      "algorithm": "sha512",
+      "hash": "22261271a46bdbbf8b27bf34304abe69561612d5c3b56947170910948426566b812b3f72153880b64a223fff5858b5ae1e8290d46deb9271ecf6dc88b0ba3f9b",
+      "side": "both",
+      "provider": "modrinth",
+      "project": "WrpuIfhw",
+      "file": "SElnDbg1",
+      "sha256": "3733d86452b9ac572e924c2946e15e6b7052cc8fc990911f1c79b36ac3651b9f"
+    },
+    {
+      "filename": "PickUpNotifier-v21.1.1-1.21.1-NeoForge.jar",
+      "algorithm": "sha512",
+      "hash": "9754f44f3bf084f45b47c88c3830dc37ffc68b4b5d6cf03ca5015177611068e8c1725670d20c0ed4674fb619227b18ccbff39cfc687a46f5258caf91c96db6db",
+      "side": "client",
+      "provider": "modrinth",
+      "project": "ZX66K16c",
+      "file": "5NZounJc",
+      "sha256": "b49535698de9c7b5a879c8ec99175771d87d5261d5cc4c6152ba1fa51fc5676a"
+    },
+    {
+      "filename": "athena-neoforge-1.21.1-4.0.6.jar",
+      "algorithm": "sha512",
+      "hash": "ab40a306a26ce834daae921a1e87768cd2538a4bfe27a4480f97af854084cc334e7416b1bd0b7583834a32a86951283f29fd4b1df7b98a967a6b26a3ec05e2cf",
+      "side": "client",
+      "provider": "modrinth",
+      "project": "b1ZV3DIJ",
+      "file": "dJgL278E",
+      "sha256": "43699885bbce3343916d4c5c4940cf0e3f9f6f02fdeb46e8655e121b42282ec5"
+    },
+    {
+      "filename": "mcw-furniture-3.4.1-mc1.21.1neoforge.jar",
+      "algorithm": "sha512",
+      "hash": "93103f868a6a7b4fa613dbe908bcf83c4aaabf4719057d484d1636c98e6e3defa00d550a8988ff91d4d0a090463c25b898336e675da52c19bd3bd0ce37e053e4",
+      "side": "both",
+      "provider": "modrinth",
+      "project": "dtWC90iB",
+      "file": "Z5V3Ps7S",
+      "sha256": "819fda8059b210e9de8b9275c8b8e0d931054af5a5ad47771c72d9fd4ab85e88"
+    },
+    {
+      "filename": "everycomp-1.21-2.11.62-neoforge.jar",
+      "algorithm": "sha512",
+      "hash": "b7d41f7818d10a7e233a96ef5ef4e48a11becec649670d412cade15b6d7e89782136f84794de6fef03bcfa57b652da959e28ffce57d6358709bb6d4deaf04b45",
+      "side": "both",
+      "provider": "modrinth",
+      "project": "eiktJyw1",
+      "file": "qDWWyDgb",
+      "sha256": "8b2f8d2a54fa8b82f01fbb5149ebd7343ad6264173cf06708e9e18027ccf6a8b"
+    },
+    {
+      "filename": "AmbientSounds_NEOFORGE_v6.3.11_mc1.21.1.jar",
+      "algorithm": "sha512",
+      "hash": "1e615137f1e4d4e2cd0f366560922304f6d96ce7a73e9e55bae2572a1f03916efccc633b249026826471162d498a2eecba10b712f20ecfd540cb818915d8e227",
+      "side": "client",
+      "provider": "modrinth",
+      "project": "fM515JnW",
+      "file": "WGalCQAo",
+      "sha256": "72f57a9ba621f18994a17c5882f2d7fa34d27fa3614c1073d49bd3deda61b8d8"
+    },
+    {
+      "filename": "mcw-mcwstairs-1.0.2-mc1.21.1neoforge.jar",
+      "algorithm": "sha512",
+      "hash": "51533899b5e64610a642ee9e9d89eb9f193d0877a8cba16d3bfa262789334c864128b01757bff9d3db2718bd3df1fc177f9b2d45b84f06fc0a6ee15474af2fac",
+      "side": "both",
+      "provider": "modrinth",
+      "project": "iP3wH1ha",
+      "file": "4t8L0dGP",
+      "sha256": "177fe382ff22caa14983d862ead2717321315a5e4afa778d245e9acd2f61608d"
+    },
+    {
+      "filename": "carryon-neoforge-1.21.1-2.2.6.13.jar",
+      "algorithm": "sha512",
+      "hash": "e097b11d6f14e0957bab6c0276b81542e786cb86b9c31d9f25975f8c9fb04a734188b8790683298bbc5c695dc3de7d6e947616a20ad26d4a728a3beb0bb78667",
+      "side": "both",
+      "provider": "modrinth",
+      "project": "joEfVgkn",
+      "file": "PV8oLZ1q",
+      "sha256": "d4f9576b6593db9486a89d35c1d84c31ee89141d99dbae2aa470350ab53c4e09"
+    },
+    {
+      "filename": "mcw-doors-1.1.5-mc1.21.1neoforge.jar",
+      "algorithm": "sha512",
+      "hash": "43ddf00be46af91c009a95392a094f05017155214c46c7980042cbcf871864dc792416497019e688eb558897c87848bd70c282ec4a6d7b268e1ba30389ba987a",
+      "side": "both",
+      "provider": "modrinth",
+      "project": "kNxa8z3e",
+      "file": "u7BRX44F",
+      "sha256": "87261e309f5e10c9910169d5acbba613cab3a2d2270698b0bd47e657a45b0518"
+    },
+    {
+      "filename": "morejs-neoforge-1.21.1-0.16.0.jar",
+      "algorithm": "sha512",
+      "hash": "3fbbe82b5b827e03518f7e515978af4e9fc0736b5385f80b5b86ef562a51e53fe32e815d416a6a0fe1ba752f835fbf641b42b59b5ffd5bb6469abb8b74ab29a2",
+      "side": "both",
+      "provider": "modrinth",
+      "project": "mo64mR1W",
+      "file": "kyNrtsUY",
+      "sha256": "0d25215db6f4ba53a1ac69eddcbc3ef4fd5e9834947317a01925eaa49fc17ab7"
+    },
+    {
+      "filename": "mcw-trapdoors-1.1.5-mc1.21.1neoforge.jar",
+      "algorithm": "sha512",
+      "hash": "70721b55802192d678b6fb66619c6e210a49d5e829fc1951c70c27d8ed940c446979e36dd06221c6a35e358e97fb57c22c41ed0b24cd6d03519926b81d58d4b4",
+      "side": "both",
+      "provider": "modrinth",
+      "project": "n2fvCDlM",
+      "file": "StnP0RNi",
+      "sha256": "1408d46bc2e7515b25b4da8393f8dbb3d79bcd9fb6d51fcf26fe84734c2597af"
+    },
+    {
+      "filename": "mcw-paintings-1.1.0-mc1.21.1neoforge.jar",
+      "algorithm": "sha512",
+      "hash": "3a0680c5282f18e4e35071c24b759eb0b217dac5de98ab2e11a523f04c3a1985c26b4740793f1faeb93313a8c3e7f0df6286b6d895ba45c0d636ec8dc3150410",
+      "side": "both",
+      "provider": "modrinth",
+      "project": "okE6QVAY",
+      "file": "W9QHKmDh",
+      "sha256": "fddf73508f3c98cadd9b3c1fe08d792141eb3db7f89134cf313ed175c3ba031c"
+    },
+    {
+      "filename": "handcrafted-neoforge-1.21.1-4.0.3.jar",
+      "algorithm": "sha512",
+      "hash": "4ff5fb2aa9582b886d03f647fe9b8c12a828d29a1787e9c9b463be18192ea798e6a4ac83479623042791bce0bacbf6e3e2c2e9ef086640aeeb6970d3404e7ee4",
+      "side": "both",
+      "provider": "modrinth",
+      "project": "pJmCFF0p",
+      "file": "JfqnpP2Z",
+      "sha256": "6f2a776fb28ed07d370899814e5e711fbeebe31396097d78a3b550439b364948"
+    },
+    {
+      "filename": "sound-physics-remastered-neoforge-1.21.1-1.5.2.jar",
+      "algorithm": "sha512",
+      "hash": "958747dc1914536e357512dd2f0b926f2ee936dace3f9a43a0e8eb51ae6f35b9c7359529ee48d2ac50d190b02b617d94d22eced202ecd3056494c71a4958b14b",
+      "side": "client",
+      "provider": "modrinth",
+      "project": "qyVF9oeo",
+      "file": "85fA7L1W",
+      "sha256": "108cac1fe49d0dc210183d69787db5a359cdc03c5b580eb8ab0208be7f072982"
+    },
+    {
+      "filename": "mcw-holidays-1.1.2-mc1.21.1neoforge.jar",
+      "algorithm": "sha512",
+      "hash": "439c93fe0a8ca363898b3d3d85e0413d7988927ae0a2716e2c4deed9a4097607087abc09a7dc60ac726d7cab9491d444e296ee57e5f0708ddb8951df2ac911a2",
+      "side": "both",
+      "provider": "modrinth",
+      "project": "rH20L2Lp",
+      "file": "2mO9Xhpt",
+      "sha256": "f972b8d62ce77539129015732eb2e2d2d600cc036bf2cfbd7491b9d66e199350"
+    },
+    {
+      "filename": "coroutil-neoforge-1.21.0-1.3.8.jar",
+      "algorithm": "sha512",
+      "hash": "daae9e37acddedccad05e3f8e565f8b4c237f25b2462e043428f88b32fc27e4bc3a00955ed7426a7d7f93f068b4e96b37e2e42d121d40fdf94a31b6c2b7440e0",
+      "side": "both",
+      "provider": "modrinth",
+      "project": "rLLJ1OZM",
+      "file": "H2YXCYUY",
+      "sha256": "9b32bcf2c793d33b93b5d4739c0dc4b64231025c7dc5fe40732b66d7cf4b2826"
+    },
+    {
+      "filename": "betterdays-1.21.1-3.3.6.3-NEOFORGE.jar",
+      "algorithm": "sha512",
+      "hash": "0eb11977abb06a0c36764019a9299347480bfc728233a2df4e968b368487626728d546ade45a2edcb0e620485189e440c22fc7a99671888a86367514551ac78d",
+      "side": "both",
+      "provider": "modrinth",
+      "project": "tPLE214j",
+      "file": "Ho93yCC3",
+      "sha256": "03acad0637dd5d86361178eb3e87ad8f2ed965e9c84514df4dc4228bb24aa2aa"
+    },
+    {
+      "filename": "mcw-lights-1.1.5-mc1.21.1neoforge.jar",
+      "algorithm": "sha512",
+      "hash": "a6e1c4419b70a3f9225ad03daafca22c8a7da432ec4939b8029455927e3b44683a20e89a3299da78f124d0438e188dad3735d2018a931ad4d553ec9d3b83a9ca",
+      "side": "both",
+      "provider": "modrinth",
+      "project": "w4an97C2",
+      "file": "5U2kQZIL",
+      "sha256": "b27cd68a7673874b0f6d765bdef2a022666cc07ca0e5057209a16d1a535da9e4"
+    },
+    {
+      "filename": "crawlondemand-1.21-1.21.5-1.2.0+neoforge.jar",
+      "algorithm": "sha512",
+      "hash": "d307705d4834d91b6c1fb975574bd30eaee67f71455466bb57ab4c23d2056044634e4f97e5fee1f983a7b1c761eb5a5a64e17669b67f8d497707bb088254859c",
+      "side": "both",
+      "provider": "modrinth",
+      "project": "wcXLQVhg",
+      "file": "HNDAAz4p",
+      "sha256": "ef5452a9c567c666c4e9af5e0dab8af9d0fb06387b3aadc9da5602d1b11ff25e"
+    }
+  ],
+  "index_sha256": "75d4bb8d8bec2840887a6004df939092c4fdcec4161de0b649e3538cc6a935ef",
+  "metadata": [
+    {
+      "file": "mods/32274.pw.toml",
+      "sha256": "fba45c6273bbd4e323541ca6476ecb857edb1e4577bd58ccc1101fbf8cc7b249"
+    },
+    {
+      "file": "mods/60089.pw.toml",
+      "sha256": "524326bbcbf3e3ae523420a34082c9488478e430caad7e53bcf546982225b0ff"
+    },
+    {
+      "file": "mods/231484.pw.toml",
+      "sha256": "c38bf6239f7be43d02f884fa593af8ce51edc061c2f4d3108cbe0d4d718215ff"
+    },
+    {
+      "file": "mods/232131.pw.toml",
+      "sha256": "ba6279a271986851ebb353aaecf1a4b1deab338d65775c1389d2ba2a5204c71c"
+    },
+    {
+      "file": "mods/235577.pw.toml",
+      "sha256": "ea9f0accb0ba3322201ed750e60b489e3fb33acc22a0647a7fa76e78920feb59"
+    },
+    {
+      "file": "mods/238086.pw.toml",
+      "sha256": "282cdb0407fc98a835e1012aea4d9311c5f91918f3a35fde626fbb008a67778c"
+    },
+    {
+      "file": "mods/238222.pw.toml",
+      "sha256": "bb8c3b74853652e6fb353512af158316a561224fa0bb4bad827b243fae5ad00a"
+    },
+    {
+      "file": "mods/243076.pw.toml",
+      "sha256": "73931bd0be638990158b5238663eba482bef98d2eb7f79f496505bd13ca96077"
+    },
+    {
+      "file": "mods/243121.pw.toml",
+      "sha256": "d92e821d78103d007ee16c210bf58be7b188b195f2d0c3fbd023d588bc746b94"
+    },
+    {
+      "file": "mods/245755.pw.toml",
+      "sha256": "8d89094439b107be85b64f5e9f2baf67b8858c80ed25bf25fbcfd9ebaa0cb6e9"
+    },
+    {
+      "file": "mods/248787.pw.toml",
+      "sha256": "a4e9df9edc1f9c965231d30dc89c24afab6e0f492a7009abcf7a2c4d84f07e4b"
+    },
+    {
+      "file": "mods/250398.pw.toml",
+      "sha256": "47f8c940fbbfd922733a541a96b420b21317698e6d256d1658161700c760ddef"
+    },
+    {
+      "file": "mods/250498.pw.toml",
+      "sha256": "04b5bc35aeba8ca2dda5a379b628b87cc47a1aab51e3fdad83bfaaf10b2a9c3f"
+    },
+    {
+      "file": "mods/254268.pw.toml",
+      "sha256": "c71dd50d010185a9cb62148a9e2277b53459a722f8e9280d367f68af86719816"
+    },
+    {
+      "file": "mods/255308.pw.toml",
+      "sha256": "6d991b66ebdfca13fc8cd3601e7f93e70abe6e22a92832b78c640ac16da58722"
+    },
+    {
+      "file": "mods/268560.pw.toml",
+      "sha256": "8b1120de338a997c0d4de363ad39c126ccc930139e75c6735aeda68b52eb2da0"
+    },
+    {
+      "file": "mods/283644.pw.toml",
+      "sha256": "235b6c64b0fcfb4a21be4762f35127e86575f51e08041e5805b977952f6f0278"
+    },
+    {
+      "file": "mods/306770.pw.toml",
+      "sha256": "f147fb9deb93781c6491f2327ab15c58549d9bbdfc877a5375570e4f636273d3"
+    },
+    {
+      "file": "mods/309858.pw.toml",
+      "sha256": "3725bf4d6206ff9fb2d67d2993c22a4de93884792cc2e9e83e2adf1b8cd9ba42"
+    },
+    {
+      "file": "mods/309927.pw.toml",
+      "sha256": "1272af471b29318b06e5e9b9f147d869d301c14bd50af043f1977d287ced4c9c"
+    },
+    {
+      "file": "mods/312353.pw.toml",
+      "sha256": "792cc2aca448ecde0147145d81328198e31a626b6421fa163125c44fc9ee4e74"
+    },
+    {
+      "file": "mods/313970.pw.toml",
+      "sha256": "e702d66b095439629a25c99e3b7a28ba3137183c81efea03c5fc179fc5bfb356"
+    },
+    {
+      "file": "mods/314906.pw.toml",
+      "sha256": "785a7eb1de3d6478a01d8413ef999596a13b34f94dc63f0b5f3c074322788cdd"
+    },
+    {
+      "file": "mods/324717.pw.toml",
+      "sha256": "febc6e3005c096ae2830d90694aa246400849369fa7f17090927cf2d8e38f6bb"
+    },
+    {
+      "file": "mods/328085.pw.toml",
+      "sha256": "d50c0103b7d5c633a7c396f6b4feb8111f1e2397be01ef55b56f98ba5f7e2755"
+    },
+    {
+      "file": "mods/348521.pw.toml",
+      "sha256": "97887382246a30dfc4b88bdd8af3582b92cd20497ea1418b77113f2f626d203d"
+    },
+    {
+      "file": "mods/351264.pw.toml",
+      "sha256": "26a2ba56d5dc620e68564babe057aef613def1a4edb5b95b0310f333c613c4f1"
+    },
+    {
+      "file": "mods/360203.pw.toml",
+      "sha256": "3739e43fe9fb8f952d3da2df2ce73a168845d5b89b2e745d2fe41aa685ce1e38"
+    },
+    {
+      "file": "mods/361276.pw.toml",
+      "sha256": "b20b73399a3b19e40f2c8dd507b8d2aa3b33d5ea1d3b8bdfa38e1ef0f3d8e8f2"
+    },
+    {
+      "file": "mods/367706.pw.toml",
+      "sha256": "04ca6111afad5bba98b9bae2986efd9e8b3753c6acdf02718522e772c81285e7"
+    },
+    {
+      "file": "mods/382216.pw.toml",
+      "sha256": "0827a50c35d51a6bc46eac540e9b6961a4348752aa045919246dc46ab810861c"
+    },
+    {
+      "file": "mods/388172.pw.toml",
+      "sha256": "ff2f4690c63e6cdca09856126f36bf1586062d292582c303d7c2dcb39cdbc6d9"
+    },
+    {
+      "file": "mods/394468.pw.toml",
+      "sha256": "3fca6683daee96e1a86f2b3c9e41f50de8b8c25490428cc56c37bb8df0237b9b"
+    },
+    {
+      "file": "mods/398521.pw.toml",
+      "sha256": "e92f0ef7d7849e71ab32d365cd6e37f62b492595e7d10704a45f4d74d834f510"
+    },
+    {
+      "file": "mods/401955.pw.toml",
+      "sha256": "36779fecf044df9c8bad9c4cbf3ddcf060949bd0891238fdc2968afe6feea40a"
+    },
+    {
+      "file": "mods/404465.pw.toml",
+      "sha256": "48857e54145fed2ae19385de9be8f548cc8f452741450bc0b653aad9e74ad48e"
+    },
+    {
+      "file": "mods/404468.pw.toml",
+      "sha256": "9b65017178286116b0e00bdaee0a19c5348ee2d543f19caba2e6f966a908fccb"
+    },
+    {
+      "file": "mods/410295.pw.toml",
+      "sha256": "cd096cf571379e5fda48781733dcde0a6a36bf120ff2800f01bf2a8bc207826d"
+    },
+    {
+      "file": "mods/412082.pw.toml",
+      "sha256": "8d9181325f666bbd2bad2f94d893e556c0caafcda2b1824737c57960f69e86b6"
+    },
+    {
+      "file": "mods/416089.pw.toml",
+      "sha256": "882888c42133c39dd463eb5b39bdaf2a24a03ef151ca7c7a6cc41e02765ead1a"
+    },
+    {
+      "file": "mods/416294.pw.toml",
+      "sha256": "996e1aa911179db2cd59d9d1c8f541054bdaf1969998f015f2a6edeb1c414c29"
+    },
+    {
+      "file": "mods/416935.pw.toml",
+      "sha256": "1b5fa080987c6606d7acc5dfbd71356f85ead7af284e17b3c7eeb60a6e1f3650"
+    },
+    {
+      "file": "mods/417802.pw.toml",
+      "sha256": "d7392c32d95a8d40ac297291f560001b147a77f41b593e73b76ae47b5dc89e17"
+    },
+    {
+      "file": "mods/419699.pw.toml",
+      "sha256": "e2b70cafb85fb3b997ade1bab272016dd0217f9e55daa4d17f0e24f3919cb4b6"
+    },
+    {
+      "file": "mods/421377.pw.toml",
+      "sha256": "5fc3a1e185cfe8ef09a0750bd7d3613a3dd8e3cc9eff139feb2974d9811c0915"
+    },
+    {
+      "file": "mods/422301.pw.toml",
+      "sha256": "c050851e81a504b58847157cb648d9daa272fc22360b9a713259106760908752"
+    },
+    {
+      "file": "mods/429235.pw.toml",
+      "sha256": "61801f1c19a767381253e1ec336166b58941044648ed46978d96e01aec6d5b33"
+    },
+    {
+      "file": "mods/439890.pw.toml",
+      "sha256": "f753d6938461a2345d71e5ec31f2e63f5db8a7fe6164134a7be83a5ea1827c13"
+    },
+    {
+      "file": "mods/455508.pw.toml",
+      "sha256": "b35ea833a0523b7eed4c1ebea55e052d2cabf03988654f1eeb4e6ae3c4b4b7ee"
+    },
+    {
+      "file": "mods/499980.pw.toml",
+      "sha256": "f60476c4d383b8e7cfb8d79e95dc9646e88dada250169f1748f8ef7c52182e28"
+    },
+    {
+      "file": "mods/511770.pw.toml",
+      "sha256": "008de8fdc47801814ac95abcf677ee20a2dfcfe3a189329177546668b47416f8"
+    },
+    {
+      "file": "mods/527361.pw.toml",
+      "sha256": "4134bbcbf2aee6c4c3a96d4b301b6d3ca5d6a46fd45c93e6bdf4bd417fcd168c"
+    },
+    {
+      "file": "mods/531761.pw.toml",
+      "sha256": "aacf912dd8c40d580ff97f4ec9d95aba8b59889352c7c0ad74e9b3664e6dc60e"
+    },
+    {
+      "file": "mods/532610.pw.toml",
+      "sha256": "781eb14087f99fdb2b1eef2f53d370ecb4653157db0da76e263fccc5aa35ba63"
+    },
+    {
+      "file": "mods/549225.pw.toml",
+      "sha256": "c7d4cdcbee765ce282f328fb458ab7079cec635dc593bc713a9280ee4c9dca25"
+    },
+    {
+      "file": "mods/551586.pw.toml",
+      "sha256": "8a5b990ebbaf8e14d8a968758dcd26db85bc9c65cd57510dd37fb18ac4286b80"
+    },
+    {
+      "file": "mods/561885.pw.toml",
+      "sha256": "33311883140b734f0255b0620ea9009127518303869c8e93f66769d75cfd1209"
+    },
+    {
+      "file": "mods/605375.pw.toml",
+      "sha256": "b77ff90070f14d6be192aa4e9c4f4196f5860845b55962fe164a134288966c3a"
+    },
+    {
+      "file": "mods/618298.pw.toml",
+      "sha256": "7c4fee2a6ed750c8242fe685b574acc463c9592e3075f4a8784046230b1a67ba"
+    },
+    {
+      "file": "mods/619320.pw.toml",
+      "sha256": "c6e80a17639cde572e5c0ef41c441617549af5d56b6019dd67418ec4ae115ca0"
+    },
+    {
+      "file": "mods/626761.pw.toml",
+      "sha256": "93d0a2f8020be411cd1e2cbf634829dde56dac6c61bb4476eb9413a7750482ef"
+    },
+    {
+      "file": "mods/631098.pw.toml",
+      "sha256": "1d07db39cf3731a53c71e0aa3546aef4ee1e0e3edb1d15d0ef017b6a1ded128a"
+    },
+    {
+      "file": "mods/639842.pw.toml",
+      "sha256": "6b7be05fbd43ca7618e5ac7835a4fffdd47fd58ee58f3b32a7c6ab8031305ab9"
+    },
+    {
+      "file": "mods/658587.pw.toml",
+      "sha256": "7d57a63772e995952da8544bc02536027f4041ca69bd0ac5eb22196254cb62b8"
+    },
+    {
+      "file": "mods/659110.pw.toml",
+      "sha256": "2286ac6623a635e69e027b707d2f2afb78c1d969ab1a73b6fdebb0e5680e64bd"
+    },
+    {
+      "file": "mods/659887.pw.toml",
+      "sha256": "e5a5cec2c9f82eb6cfdc7e5992d8561d5e22c783d33d2b0b861d0da7f0df3926"
+    },
+    {
+      "file": "mods/686836.pw.toml",
+      "sha256": "558d29e09af1181fca3aa669c1c056b0ce8805e130ac05a33d5e7d7da6a231ca"
+    },
+    {
+      "file": "mods/688768.pw.toml",
+      "sha256": "ec9cc5f60d8761401aed9be765082e2e63492ede88edac5ad2b8ca33c76a41fc"
+    },
+    {
+      "file": "mods/714059.pw.toml",
+      "sha256": "cd77f43fc0565d9a9e9cb04812bca0589248c2aa828784336ddf62931a20f907"
+    },
+    {
+      "file": "mods/769203.pw.toml",
+      "sha256": "294094b3b7fdd3c90ea97c369c4f48ec1c559981ff4fbd2e22e4057c7c9a44f6"
+    },
+    {
+      "file": "mods/790626.pw.toml",
+      "sha256": "bf00bf288df9fe692ca8f38530fbb8c13e066d3200a3d51b2999ad0d3fb350c4"
+    },
+    {
+      "file": "mods/817709.pw.toml",
+      "sha256": "bcc45282365b65ddcf7232e7d1f2423b0a61d75a0b0aa362e5b25974d98bb514"
+    },
+    {
+      "file": "mods/835687.pw.toml",
+      "sha256": "259715b5f5217761d6edf5c61bc46fdc7be564002445fd4ffc7959265e511ff4"
+    },
+    {
+      "file": "mods/852465.pw.toml",
+      "sha256": "1daf60cb81bf4eda0f4a1c5757d3e200ae89d196d287f72f209aaa4225f015b9"
+    },
+    {
+      "file": "mods/855414.pw.toml",
+      "sha256": "90e6d9a18591c7173ebf9ae01af27d13ac94ba3344843dd196a91fdf1ec1b364"
+    },
+    {
+      "file": "mods/856996.pw.toml",
+      "sha256": "e860f3f2ba3d94189df7722e072337ca0a8c2b20d896768104a51b6682023f6a"
+    },
+    {
+      "file": "mods/858542.pw.toml",
+      "sha256": "c1988cef37200ce9e7c02cf54a1dd8f741b2b89a4db33003117ccb1d641d3450"
+    },
+    {
+      "file": "mods/896746.pw.toml",
+      "sha256": "c40bf22a674dd4aa8b93ac7aadbc39259474c3c171e1cb121b6d9c5414196d8a"
+    },
+    {
+      "file": "mods/897116.pw.toml",
+      "sha256": "b0261bfc68cee9dacef226ca6213457c6086b429b5e1265d96da6fc297f72d6b"
+    },
+    {
+      "file": "mods/898963.pw.toml",
+      "sha256": "389c866ada7c588afc856faf8be56fac8a9754aa07f4604560cbfca5bf85cb4a"
+    },
+    {
+      "file": "mods/936015.pw.toml",
+      "sha256": "39138687888f996c06e89e1f35d68d4c454cc1eb72c9ab2a038fcd5715ea0b35"
+    },
+    {
+      "file": "mods/938643.pw.toml",
+      "sha256": "1c0e65f2d5ffb5fd41552fa4b4bb7594a2420482018245ca5dc8142e8e6251de"
+    },
+    {
+      "file": "mods/940057.pw.toml",
+      "sha256": "27fee8aed7684a72113b31d98d1ded893f377d045790454a7cff97e94954b68b"
+    },
+    {
+      "file": "mods/968868.pw.toml",
+      "sha256": "59f0b12da0452926249c4e4caeddee4a7efe5c031ca8c6a9d24c43980c98ed57"
+    },
+    {
+      "file": "mods/986583.pw.toml",
+      "sha256": "a84d64b1dcce90b59cf80256681b98bb9ef3ae0abb0b84eb426fe2a1237d7af1"
+    },
+    {
+      "file": "mods/1001614.pw.toml",
+      "sha256": "918df5b1ea8150816e4038b87920bb9645381c1a119c837e978b16c0271bde2b"
+    },
+    {
+      "file": "mods/1005914.pw.toml",
+      "sha256": "cdfa72fbdb4deceb1c04824c05fb904c113da8634f35ea436714bb1e9f31a226"
+    },
+    {
+      "file": "mods/1010827.pw.toml",
+      "sha256": "8cdcc4a695bbdb9a2d38fc4d953ee0e3d4c1c017540b917029755ac8ffff7a54"
+    },
+    {
+      "file": "mods/1015096.pw.toml",
+      "sha256": "d7abdca3238b8d8ea572119332078433b555147e73e8e9e9733fa3805ae195fb"
+    },
+    {
+      "file": "mods/1015100.pw.toml",
+      "sha256": "0ca5fad354caf0ce0c46f840bb364343300c5a31f500a338eeee19140825fbc2"
+    },
+    {
+      "file": "mods/1015105.pw.toml",
+      "sha256": "4c47228bbef6909a93c8d6c6c909cdb3b95f590986e1c6fff1ab726fa65391de"
+    },
+    {
+      "file": "mods/1015112.pw.toml",
+      "sha256": "aba6595566621620a37e6ed8ddefe364dcb578d7d217f871af3175e7bf885868"
+    },
+    {
+      "file": "mods/1015114.pw.toml",
+      "sha256": "6b8901a0bd8a97415afb17519454c83d41e26bfa1978cb8e373ee2e1bd546edd"
+    },
+    {
+      "file": "mods/1015115.pw.toml",
+      "sha256": "b5bf77811704cb62b89648fdb0bfc86dc64ff53fe532846814bf724e1f7aa075"
+    },
+    {
+      "file": "mods/1015118.pw.toml",
+      "sha256": "ea7f5f3f1f5bb8690c9502ab1f463006ab638ff5bb95106323e0899b4bf864b1"
+    },
+    {
+      "file": "mods/1015123.pw.toml",
+      "sha256": "c0194b87f908c84ad0db2d73351f7db895692f48790ef76a3e5ac62cb11041bc"
+    },
+    {
+      "file": "mods/1015127.pw.toml",
+      "sha256": "0051d59b8d88855dee411c734eeea9a25e353776a5ae7986a3fda63114eacc40"
+    },
+    {
+      "file": "mods/1015144.pw.toml",
+      "sha256": "8859a35465045317be217326c97aeaa90f0c7b80fa98ddb0d6747a6a55cdc308"
+    },
+    {
+      "file": "mods/1020759.pw.toml",
+      "sha256": "31b2ad495055587e8bf2b96484bc6ba322c2a44524b6c5b27b193178582ae48c"
+    },
+    {
+      "file": "mods/1040076.pw.toml",
+      "sha256": "2457b6ce89ff5c561e0cb408c56a0a367cf73c3e902132897c13fbf3ff8357c9"
+    },
+    {
+      "file": "mods/1063926.pw.toml",
+      "sha256": "85344c81a43bbabc34b4dc3ed7dea62ad990a7e6ff86639d6894bf4fb42b6014"
+    },
+    {
+      "file": "mods/1072905.pw.toml",
+      "sha256": "dba8378c4c1d479f432a70cb61ff6cf851156873d79ff8369085664f9af4a774"
+    },
+    {
+      "file": "mods/1164949.pw.toml",
+      "sha256": "0798b4cd6ffa9a09308c57876b4e9e57e98f6f0260ec284946e57d9bfb574ffe"
+    },
+    {
+      "file": "mods/1170826.pw.toml",
+      "sha256": "f3600cef50517d9d96e782a2044fda1b789f7a266c017e36a912063d86aed4b9"
+    },
+    {
+      "file": "mods/1176760.pw.toml",
+      "sha256": "4da1535ab871f8163c6fb0fba5aa96302908f118693d375012eba1b7ab9829a1"
+    },
+    {
+      "file": "mods/1216624.pw.toml",
+      "sha256": "53fe8f065430904f092deaa9e33302bdef252b65a36448e674f9885f7beb3fda"
+    },
+    {
+      "file": "mods/1325457.pw.toml",
+      "sha256": "606e3e9c43594152009080051908b1879cfedb68d388cca04f75031649391ef1"
+    },
+    {
+      "file": "mods/1415721.pw.toml",
+      "sha256": "0555cbe923c3f874889926bd66d05d5ac2c5cb6e29d5faea9faa4d0588220eb7"
+    },
+    {
+      "file": "mods/1415723.pw.toml",
+      "sha256": "9ba7a5086b794dd103a093156c347cab7564def020581fba57796a76c634181b"
+    },
+    {
+      "file": "mods/1422273.pw.toml",
+      "sha256": "6b39274a4e726e830ade65750faf5beb200a45ccad1985570f45caeacc5d3fd5"
+    },
+    {
+      "file": "mods/1422283.pw.toml",
+      "sha256": "609c36fc05537bb2b6026faa309103d940315afa899056ecf5fc5394a4519509"
+    },
+    {
+      "file": "mods/1422284.pw.toml",
+      "sha256": "c8af2af9cff840e52ff4d61930c0dead2b16b6223f0983916f996abe1a7fab9d"
+    },
+    {
+      "file": "mods/1422293.pw.toml",
+      "sha256": "d25682d2b09c60492d2168d2594b2610a9be226bc8c9c60ca01c07a71b3d87b5"
+    },
+    {
+      "file": "mods/1422294.pw.toml",
+      "sha256": "3426a44b4d79a978ed80db21da86e0dd74e714efb285a2e511b81ce329e8c0e9"
+    },
+    {
+      "file": "mods/1475755.pw.toml",
+      "sha256": "cf67663601271d7647adb96b694859e7fc63d5c4cd9b19d7c5b01c766571e258"
+    },
+    {
+      "file": "mods/1492763.pw.toml",
+      "sha256": "8165dfef07c57d934297200427104e24c494b15fe2e9931903b65778bba7ea76"
+    },
+    {
+      "file": "mods/1613404.pw.toml",
+      "sha256": "03400eccaec4369a0a7df4c4ed7be64cae76858e370a4f95c5faa62ffa8eef03"
+    },
+    {
+      "file": "mods/1690092.pw.toml",
+      "sha256": "9ab84f61d4ef8a9bf10fd0a3ea93a36091dbd88f8250f9731d1add606817d426"
+    },
+    {
+      "file": "mods/1777371.pw.toml",
+      "sha256": "882a3264673248a97a34861e5e915cae406d8ee8e68cc2f219ea41dcf437aeb9"
+    },
+    {
+      "file": "mods/1829744.pw.toml",
+      "sha256": "e9b115e441e8e8e87700c1b9015350a3b979d005d2be92854cdb483e5438e1dc"
+    },
+    {
+      "file": "mods/mr-8shC1gFX.pw.toml",
+      "sha256": "365786701974b4e2a179bc8004ff94d9b199048ed90ce0ac57e8ed0be7eb9e4d"
+    },
+    {
+      "file": "mods/mr-ABIMzABM.pw.toml",
+      "sha256": "6802765966751991c818705c017a360c156b6b9784611325d988f45b78ce17c3"
+    },
+    {
+      "file": "mods/mr-AtB5mHky.pw.toml",
+      "sha256": "9673b693090216fc2de853d441545337214fcdf2834e77aa2d8fb7b9b0156969"
+    },
+    {
+      "file": "mods/mr-B8jaH3P1.pw.toml",
+      "sha256": "f79f2179f39642caa4ee8c605ee6ad076f3f4bf058247d59da9cd57335ca8cc8"
+    },
+    {
+      "file": "mods/mr-BAscRYKm.pw.toml",
+      "sha256": "ebd099303314848b80e1961ddcc6bd21806e0f90e17fe48533d0c61693fdc158"
+    },
+    {
+      "file": "mods/mr-C7I0BCni.pw.toml",
+      "sha256": "30da4ac6f5bb33b5a6012d91682d5f6be72f19ad5cc88a21a0ea9bc6c96ff6fd"
+    },
+    {
+      "file": "mods/mr-G1hIVOrD.pw.toml",
+      "sha256": "37498aedf86bff03348318bf037e69492d3e6ed470f5e815d38d56553840150a"
+    },
+    {
+      "file": "mods/mr-GURcjz8O.pw.toml",
+      "sha256": "cf63846500d1d0ddbd06bd72d87233ef6cd18fa6e5eaf548e62855f8b9547f49"
+    },
+    {
+      "file": "mods/mr-GmwLse2I.pw.toml",
+      "sha256": "5f91e3334f90d4ba503be9bc6db2f38be1a7166fbdeb31bd7e714f45ec5e0d91"
+    },
+    {
+      "file": "mods/mr-IgftU6Mn.pw.toml",
+      "sha256": "8cc8f710290d09e8777e806a6016fc8b01d7d5c8c38560e292b815479b2e9c87"
+    },
+    {
+      "file": "mods/mr-JIEwmDVI.pw.toml",
+      "sha256": "0e7805cc170c71cab41b100afbf212b9a665cf0c99875b3b2536a943fa99bb21"
+    },
+    {
+      "file": "mods/mr-MT2Xm0ih.pw.toml",
+      "sha256": "17c8046c89534486816c71b46b319188df8b009d45d93c15f3b928054ef2ffa9"
+    },
+    {
+      "file": "mods/mr-OsZiaDHq.pw.toml",
+      "sha256": "176d5bd9a79c5d3375d4c0ae16b1f7824e8486e00873d3998504c63bf91cad53"
+    },
+    {
+      "file": "mods/mr-QAGBst4M.pw.toml",
+      "sha256": "86335e44a4b26a82ccff2f34aecad5cf33b6d98e1ae7af6eceeeb17319ec09a2"
+    },
+    {
+      "file": "mods/mr-VRLhWB91.pw.toml",
+      "sha256": "df0d96925456c4c8701cd8d8c4cbf4c1955b829a410791ef2780554ecfbbecc5"
+    },
+    {
+      "file": "mods/mr-WrpuIfhw.pw.toml",
+      "sha256": "c0171d4fd450025ab9b7419634b9f9ce4011b1255ec84410bf5e2526fdf412b6"
+    },
+    {
+      "file": "mods/mr-ZX66K16c.pw.toml",
+      "sha256": "ae8fba02e7f81beced5f053c56935ff7f3ee20ab7f1973ee53abaf85a89ed7f6"
+    },
+    {
+      "file": "mods/mr-b1ZV3DIJ.pw.toml",
+      "sha256": "9daa46fd0a20c90011427f996c248b3d63915d81e5c9d5993db92286c24f7337"
+    },
+    {
+      "file": "mods/mr-dtWC90iB.pw.toml",
+      "sha256": "edfa5dc15405174702d7f044b6d83409e6715a0a3409138de20318d4c7d05a8e"
+    },
+    {
+      "file": "mods/mr-eiktJyw1.pw.toml",
+      "sha256": "225545776d9d665d40be92e806c3341377ae8f03cb62ec9028eaa15047534cb8"
+    },
+    {
+      "file": "mods/mr-fM515JnW.pw.toml",
+      "sha256": "8e4c542cfb143f8987f1f769e920736202f2d6d6d22f41d75d1b370100aaf723"
+    },
+    {
+      "file": "mods/mr-iP3wH1ha.pw.toml",
+      "sha256": "ef1159052689f4702e62043788a32d96522dc47e80d6a5cd1550e18b76c43706"
+    },
+    {
+      "file": "mods/mr-joEfVgkn.pw.toml",
+      "sha256": "5633bcde11f3cef7d154c74557866ee1e87e7619a42849f11683c7a0609e6556"
+    },
+    {
+      "file": "mods/mr-kNxa8z3e.pw.toml",
+      "sha256": "2c8050998c4e016958eb0dddd6c35eea14e3c373a5b567b45c8b7fbcc0c62027"
+    },
+    {
+      "file": "mods/mr-mo64mR1W.pw.toml",
+      "sha256": "5fb3528fbf0ed45e31036e5ba040fffafa87336a0e7a87feed52fac9dd9d3005"
+    },
+    {
+      "file": "mods/mr-n2fvCDlM.pw.toml",
+      "sha256": "a4ae564188c3035f2470a5eec4a1686ba378656b41a69804b38aa017deeb35fe"
+    },
+    {
+      "file": "mods/mr-okE6QVAY.pw.toml",
+      "sha256": "1646cfdf5ccd72d1daac83428232b8cd1cdc350b0f3f22d7c187c77044588205"
+    },
+    {
+      "file": "mods/mr-pJmCFF0p.pw.toml",
+      "sha256": "43368fb0cb80aa2ea67f2d134e8f8609568b050415c1e69518ff9f7f07801102"
+    },
+    {
+      "file": "mods/mr-qyVF9oeo.pw.toml",
+      "sha256": "6dce512f1733952beaefd7178e7b5a1f80598044ed3a4bc6243ad8f2de313363"
+    },
+    {
+      "file": "mods/mr-rH20L2Lp.pw.toml",
+      "sha256": "2330800ac30afcdd148c7ba0131a0e909cd8e2d1a2cabcdf37fad2824d56ff59"
+    },
+    {
+      "file": "mods/mr-rLLJ1OZM.pw.toml",
+      "sha256": "3e3d7fe664d0e1500df5ddbd9153b6999f3f4ac26c76e5a4a0239107ce9d1ffb"
+    },
+    {
+      "file": "mods/mr-tPLE214j.pw.toml",
+      "sha256": "c8c9f4955ff3a4cfe1d1d8c4e9fdd62140041801cf81499e177e3c5716e7f7f6"
+    },
+    {
+      "file": "mods/mr-w4an97C2.pw.toml",
+      "sha256": "60c6cf8a389086ff4a5828bc2a3faddef177a357d37f7978a18d6e777affd4bf"
+    },
+    {
+      "file": "mods/mr-wcXLQVhg.pw.toml",
+      "sha256": "d0839d5c8c8848439120c2c3b2e01d808e49904c5819601244dcf2368818f9f1"
+    }
+  ],
+  "minecraft": "1.21.1",
+  "neoforge": "21.1.266"
+}

@@ -1,0 +1,12 @@
+name = "ApothicEnchanting-1.21.1-1.6.4"
+filename = "ApothicEnchanting-1.21.1-1.6.4.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha256"
+hash = "aff9837f45c1c981d47a9e60b780c37a151ef881937faf5f72092895104c8bbb"
+
+[update.curseforge]
+file-id = 9095862
+project-id = 1063926

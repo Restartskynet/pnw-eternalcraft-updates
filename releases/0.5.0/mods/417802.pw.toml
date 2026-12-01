@@ -1,0 +1,12 @@
+name = "GatewaysToEternity-1.21.1-5.1.0"
+filename = "GatewaysToEternity-1.21.1-5.1.0.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha256"
+hash = "5e4f87781e045e67492c0589b1062504df76ca33215ab0358fc8e4a1be5efac5"
+
+[update.curseforge]
+file-id = 6926284
+project-id = 417802
