@@ -1,0 +1,12 @@
+name = "player-animation-lib-forge-2.0.4+1.21.1"
+filename = "player-animation-lib-forge-2.0.4+1.21.1.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha256"
+hash = "dbe5de45f5cd60c0e5e47af14e6d564534a98456e973cf670cb881f6938eee92"
+
+[update.curseforge]
+file-id = 7389814
+project-id = 658587

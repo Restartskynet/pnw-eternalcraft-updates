@@ -1,0 +1,12 @@
+name = "aether-1.21.1-1.5.10-neoforge"
+filename = "aether-1.21.1-1.5.10-neoforge.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha256"
+hash = "b19386301560a017a458e9790a7b59999e270f93010def0b61e7cbe4c8630dbf"
+
+[update.curseforge]
+file-id = 7043502
+project-id = 255308

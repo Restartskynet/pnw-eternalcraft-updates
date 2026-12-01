@@ -1,0 +1,12 @@
+name = "domum-ornamentum-1.0.231-main"
+filename = "domum-ornamentum-1.0.231-main.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha256"
+hash = "04c0c902bdbcbd48e38bee5a323907ae0b7b7db4ff4a3e4da7c45334b65610a1"
+
+[update.curseforge]
+file-id = 7789217
+project-id = 527361
