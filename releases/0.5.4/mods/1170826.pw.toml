@@ -1,0 +1,12 @@
+name = "integrated_aether-1.0.0-1.21.1-neoforge"
+filename = "integrated_aether-1.0.0-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha256"
+hash = "313b7cc99ef980eca90b317e57bd2e76b7c966beba9959feec97674eaba60f0c"
+
+[update.curseforge]
+file-id = 9834106
+project-id = 1170826

@@ -1,0 +1,12 @@
+name = "SimplyTooltips-neoforge-0.1.5"
+filename = "SimplyTooltips-neoforge-0.1.5.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha256"
+hash = "fdac367da1c5243ac5225f00f831b786817452ee9fa6a7f4acd99ec819b0f2b7"
+
+[update.curseforge]
+file-id = 8715141
+project-id = 1475755

@@ -1,0 +1,12 @@
+name = "irons_lib-1.21.1-2.3.0"
+filename = "irons_lib-1.21.1-2.3.0.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha256"
+hash = "578d9ebfad529c0587efab2690bb469811f3a0a3593064c74263fdf909449f39"
+
+[update.curseforge]
+file-id = 9328060
+project-id = 1492763

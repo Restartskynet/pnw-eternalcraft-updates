@@ -1,0 +1,12 @@
+name = "lootr_more_compat-1.21.1-neoforge-1.0.0"
+filename = "lootr_more_compat-1.21.1-neoforge-1.0.0.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha256"
+hash = "4deeca876192da3d27496d6cf91bb2814edf5c4550e541d1009b5d92dedbc34a"
+
+[update.curseforge]
+file-id = 9805188
+project-id = 1829744

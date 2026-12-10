@@ -1,0 +1,12 @@
+name = "gravesaccessories-neoforge-1.21.1-0.2.0"
+filename = "gravesaccessories-neoforge-1.21.1-0.2.0.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha256"
+hash = "1c7d13f3a30c1f78f4853b87f5ffe00ca4a8212ac79e007f790514ed69b35ebb"
+
+[update.curseforge]
+file-id = 9391303
+project-id = 1777371
