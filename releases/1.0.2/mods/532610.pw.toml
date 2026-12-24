@@ -1,0 +1,12 @@
+name = "owo-lib-neoforge-0.12.15.6-beta.1+1.21"
+filename = "owo-lib-neoforge-0.12.15.6-beta.1+1.21.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha256"
+hash = "5fc306ad3d42e1dc26812f2df856e7c232376405caab6af4f5aaffe89cd2b256"
+
+[update.curseforge]
+file-id = 9215303
+project-id = 532610

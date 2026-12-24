@@ -1,0 +1,8 @@
+name = "restarts_worlds-0.4.21"
+filename = "restarts_worlds-0.4.21.jar"
+side = "both"
+
+[download]
+url = "https://github.com/Restartskynet/pnw-eternalcraft-updates/releases/download/assets-1.0.2/restarts_worlds-0.4.21.jar"
+hash-format = "sha512"
+hash = "4722b027ad57c5046f8eba6b2a192276ba882feaccd5d728dce98515590a9e95480a835968207ad1c7eb5dade30ffdd4fdd6922a0e150a3a1212952024723fd2"

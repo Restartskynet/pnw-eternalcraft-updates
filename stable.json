@@ -1,8 +1,8 @@
 {
-  "version": "1.0.1",
+  "version": "1.0.2",
   "minecraft": "1.21.1",
   "neoforge": "21.1.266",
-  "pack_sha256": "cb998d42600ac72251d75c3051707edc2c8d6024ab25317d1861c9d9c3963c62",
-  "files_sha256": "71df4b53fa4b6a3997cc4ac6ad216a80ec9ce97888e1e54a3fc540a3bf58ad07",
-  "server_lock_sha256_lf": "729754590d69bae4a6c22eda658a5321aa868837fa2da072bb703a1a09ee6a63"
+  "pack_sha256": "8593804f249b309a1f150476b4472e604ab95537a92df565548aaf129b526efa",
+  "files_sha256": "b772656b453abd91480e91b7c9de985aa3a67d53cfe346a4680b711538280aa7",
+  "server_lock_sha256_lf": "28e9a4b5fde7b1427bf796a760e73cb3b431f0df056c074a4c1dbd5bb7ce09b8"
 }
