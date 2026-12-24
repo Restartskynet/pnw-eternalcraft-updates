@@ -1,0 +1,12 @@
+name = "Galosphere-1.21.1-1.5.4-Neoforge"
+filename = "Galosphere-1.21.1-1.5.4-Neoforge.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha512"
+hash = "a5f49118bbf055210f82cd50e32a6827929ea03aebfabb252cbe882f4503318fac2f4703e14a938e9bbbeb8d391bc7792b4c0dd71623b90919252f3994117a60"
+
+[update.curseforge]
+file-id = 8211172
+project-id = 631098

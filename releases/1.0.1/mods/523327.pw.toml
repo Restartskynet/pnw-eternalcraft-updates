@@ -1,0 +1,12 @@
+name = "dragonfight-1.21.1-5.1"
+filename = "dragonfight-1.21.1-5.1.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha256"
+hash = "a38c0f95f91fccd8f125897a26fd5f5d291224568ca234d66a09f592aadabfc5"
+
+[update.curseforge]
+file-id = 9615234
+project-id = 523327

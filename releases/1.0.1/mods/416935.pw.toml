@@ -1,0 +1,12 @@
+name = "valhelsia_core-neoforge-1.21.1-1.1.5"
+filename = "valhelsia_core-neoforge-1.21.1-1.1.5.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha256"
+hash = "8364c248ea4b8975327bc6cc36478ecdc1567110a6c8a47ce6b43e648edd1127"
+
+[update.curseforge]
+file-id = 6296775
+project-id = 416935

@@ -1,0 +1,12 @@
+name = "defaultoptions-neoforge-1.21.1-21.1.4"
+filename = "defaultoptions-neoforge-1.21.1-21.1.4.jar"
+side = "client"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha256"
+hash = "dd1fa2d26dde6560291cb47baf4012198420932fd8167348a795e3c49e552ffe"
+
+[update.curseforge]
+file-id = 6804664
+project-id = 232131
