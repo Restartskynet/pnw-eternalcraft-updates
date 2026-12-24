@@ -1,0 +1,12 @@
+name = "voicechat-neoforge-1.21.1-2.6.22"
+filename = "voicechat-neoforge-1.21.1-2.6.22.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha256"
+hash = "63116a4d21bd57221482d971dd85822f7c723c210b60411670cdb0aa26873cac"
+
+[update.curseforge]
+file-id = 8601207
+project-id = 416089

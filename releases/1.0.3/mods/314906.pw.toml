@@ -1,0 +1,12 @@
+name = "ftb-chunks-neoforge-2101.1.24"
+filename = "ftb-chunks-neoforge-2101.1.24.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha256"
+hash = "4fd569936a0dc966e114d92d98277baec6c9b8337b215a30648b63f9cb860a1f"
+
+[update.curseforge]
+file-id = 9594476
+project-id = 314906

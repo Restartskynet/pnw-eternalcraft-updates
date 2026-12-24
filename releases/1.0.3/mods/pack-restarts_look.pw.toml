@@ -1,0 +1,8 @@
+name = "restarts_look-0.1.8"
+filename = "restarts_look-0.1.8.jar"
+side = "client"
+
+[download]
+url = "https://github.com/Restartskynet/pnw-eternalcraft-updates/releases/download/assets-1.0.3/restarts_look-0.1.8.jar"
+hash-format = "sha512"
+hash = "144cb25f21a85d647ff5c5e1abdc67a87b4d52496347fa690357ee11e825a321272f83c8e1267e643529abe8c7adb5d5b18bc0f827ab68c6bdfa32155872c9fc"
