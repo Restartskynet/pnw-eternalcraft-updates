@@ -1,0 +1,12 @@
+name = "YungsBetterNetherFortresses-1.21.1-NeoForge-3.1.5"
+filename = "YungsBetterNetherFortresses-1.21.1-NeoForge-3.1.5.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha256"
+hash = "5450a64a7036237f449496837e08f3e5b3aa1d7974a10df43944172def75d8ff"
+
+[update.curseforge]
+file-id = 6606621
+project-id = 1015118

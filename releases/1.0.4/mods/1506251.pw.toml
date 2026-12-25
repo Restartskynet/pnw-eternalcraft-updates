@@ -1,0 +1,12 @@
+name = "Windy_NeoForge-1.21.1-v1.2.1.1"
+filename = "Windy_NeoForge-1.21.1-v1.2.1.1.jar"
+side = "client"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha256"
+hash = "687649a63e9f73af63451224bbd38e3ed3c824799a8b71ae68cd76a971793de6"
+
+[update.curseforge]
+file-id = 10033805
+project-id = 1506251
