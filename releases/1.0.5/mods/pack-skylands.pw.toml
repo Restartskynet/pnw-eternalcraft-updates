@@ -1,0 +1,8 @@
+name = "skylands-wild-horizons-0.9.6.1-wh.16"
+filename = "skylands-wild-horizons-0.9.6.1-wh.16.jar"
+side = "both"
+
+[download]
+url = "https://github.com/Restartskynet/pnw-eternalcraft-updates/releases/download/assets-1.0.5/skylands-wild-horizons-0.9.6.1-wh.16.jar"
+hash-format = "sha512"
+hash = "59aa93b0d527b6901929b8a09747ccbf0ae91dd23f05c9f250dc3cdcc14ef3eb2d03a47b96df100522ace5f3fc27b9d712bc12e03b6c48207f7955533463f93c"

@@ -1,0 +1,12 @@
+name = "idas-1.14.0-1.21.1-neoforge"
+filename = "idas-1.14.0-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha256"
+hash = "36df60a527352005bbffd851e1e29bd31ab5e6404d5396dda67cf17bc38dd0af"
+
+[update.curseforge]
+file-id = 9804397
+project-id = 605375

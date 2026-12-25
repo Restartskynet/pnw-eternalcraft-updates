@@ -1,0 +1,8 @@
+name = "swemcull-1.21.1-1.2.1"
+filename = "swemcull-1.21.1-1.2.1.jar"
+side = "client"
+
+[download]
+url = "https://github.com/Restartskynet/pnw-eternalcraft-updates/releases/download/assets-1.0.5/swemcull-1.21.1-1.2.1.jar"
+hash-format = "sha256"
+hash = "46cce94076264e9372d46a2768196f3ac3661c10c742786b1d609dfa578dc4ee"
