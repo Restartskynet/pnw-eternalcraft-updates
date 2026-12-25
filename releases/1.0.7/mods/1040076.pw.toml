@@ -1,0 +1,12 @@
+name = "IceAndFireCE-2.2.2-1.21.1-neoforge"
+filename = "IceAndFireCE-2.2.2-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha256"
+hash = "4bcca1d73585254924bc95b1b0e3a5dea692a6c2c415ad35cbe92d810fc2c1cb"
+
+[update.curseforge]
+file-id = 9784982
+project-id = 1040076

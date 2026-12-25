@@ -1,0 +1,12 @@
+name = "refinedstorage-neoforge-2.0.9"
+filename = "refinedstorage-neoforge-2.0.9.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha256"
+hash = "a1947e315ee8e4f1d4c552aecc14cb977272bee1895340558f222fa5596fe9f8"
+
+[update.curseforge]
+file-id = 8211701
+project-id = 243076

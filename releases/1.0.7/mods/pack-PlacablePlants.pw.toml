@@ -1,0 +1,8 @@
+name = "PlacablePlants-Expanded-NeoForge-1.21.1-v1.2.0"
+filename = "PlacablePlants-Expanded-NeoForge-1.21.1-v1.2.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/Restartskynet/pnw-eternalcraft-updates/releases/download/assets-1.0.7/PlacablePlants-Expanded-NeoForge-1.21.1-v1.2.0.jar"
+hash-format = "sha256"
+hash = "565d1a28ecb5569ccf681661944e9e8f3ad25abc1ff26ba8cc87f97799545308"
