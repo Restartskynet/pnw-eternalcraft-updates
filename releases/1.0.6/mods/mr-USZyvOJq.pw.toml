@@ -1,0 +1,12 @@
+name = "insanelib-2.5.8.0"
+filename = "insanelib-2.5.8.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/USZyvOJq/versions/KsCErKvE/insanelib-2.5.8.0.jar"
+hash-format = "sha512"
+hash = "42140d302d92a4c4fdbcf6841d77e564a005d4e88be98e5bcef7f736b73a427a4e0c41e45f4ebfd5c83949efe249d55775f6f58f3f0ea80a4a95c33dd277c251"
+
+[update.modrinth]
+mod-id = "USZyvOJq"
+version = "KsCErKvE"

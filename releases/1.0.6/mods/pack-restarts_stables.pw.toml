@@ -1,0 +1,8 @@
+name = "restarts_stables-0.3.1"
+filename = "restarts_stables-0.3.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/Restartskynet/pnw-eternalcraft-updates/releases/download/assets-1.0.6/restarts_stables-0.3.1.jar"
+hash-format = "sha512"
+hash = "7a64642e533666377ce6f8a7e5dd302f6e307998d9e741813c3364161ea94e739815a6f0b7816b1332a7ac96af465b49220b920bfcf99abe650b62abd19dc697"
