@@ -1,0 +1,12 @@
+name = "YungsBetterStrongholds-1.21.1-NeoForge-5.1.3"
+filename = "YungsBetterStrongholds-1.21.1-NeoForge-5.1.3.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha256"
+hash = "a9cab2fc01538368862365691f7d215309801aed0b390351681b6b60a1db7b58"
+
+[update.curseforge]
+file-id = 6272264
+project-id = 1015105
