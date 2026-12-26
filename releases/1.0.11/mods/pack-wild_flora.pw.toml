@@ -1,0 +1,8 @@
+name = "wild_flora-1.0.0"
+filename = "wild_flora-1.0.0.jar"
+side = "client"
+
+[download]
+url = "https://github.com/Restartskynet/pnw-eternalcraft-updates/releases/download/assets-1.0.11/wild_flora-1.0.0.jar"
+hash-format = "sha512"
+hash = "1164e2ecfc495fd1b0b05ef08fa1727d494becadee6da21f75463fbea85c2e87f6c189fcdf09d0bfbcafa033d1ac1e1384bca8895322c9e4024e200f2eae7c1f"

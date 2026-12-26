@@ -1,0 +1,12 @@
+name = "BetterEnd-21.0.40"
+filename = "BetterEnd-21.0.40.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha256"
+hash = "eac11ac3da2a0ada321e12d72329aef6d69c4d8305820fbe131842ef09f669f8"
+
+[update.curseforge]
+file-id = 9750314
+project-id = 1422294

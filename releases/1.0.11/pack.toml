@@ -1,0 +1,13 @@
+name = "PNW EternalCraft"
+author = "EternalCraft"
+version = "1.0.11"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "a964e254deb2d289f0b4deef9a7df4a61d231735ef3220dee94a5eee8c76d7ad"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.266"
