@@ -1,0 +1,12 @@
+name = "betterarcheology-neoforge-1.21.1-1.3.7"
+filename = "betterarcheology-neoforge-1.21.1-1.3.7.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha512"
+hash = "f58b90f597208e0d1bb9b165ce6e911b5e25d079b4d0b2d1eea810193a2236bf604ed7b38a77f41499311755fef20bd120363e76939a2f1a7acc9bd8a21cf619"
+
+[update.curseforge]
+file-id = 8447628
+project-id = 835687

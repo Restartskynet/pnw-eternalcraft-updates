@@ -1,0 +1,12 @@
+name = "RidersGear-2.1.0-neoforge-1.21.1"
+filename = "RidersGear-2.1.0-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha256"
+hash = "a4cbcf1f5868ab8d4bfd966a32e9d813afa6af9e826c87c7575ae6e58ec2f6de"
+
+[update.curseforge]
+file-id = 10092116
+project-id = 1831595

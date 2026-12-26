@@ -1,0 +1,12 @@
+name = "ApothicAttributes-1.21.1-2.11.0"
+filename = "ApothicAttributes-1.21.1-2.11.0.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha256"
+hash = "17c42bb6dd5c0d820fe090e1bb5959578cd5ab7b70caf98a2a59b319fcc7e1ba"
+
+[update.curseforge]
+file-id = 9006294
+project-id = 898963

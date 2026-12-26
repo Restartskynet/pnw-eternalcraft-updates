@@ -1,0 +1,8 @@
+name = "restarts_hardcore-0.6.9"
+filename = "restarts_hardcore-0.6.9.jar"
+side = "both"
+
+[download]
+url = "https://github.com/Restartskynet/pnw-eternalcraft-updates/releases/download/assets-1.0.9/restarts_hardcore-0.6.9.jar"
+hash-format = "sha512"
+hash = "1ca028c47f61e100474c5eedd4db52fa859b48ca0061f6b4fbbcf73ea442fcf2acc92bd3c456171fc2d68c3c44e46a09f437f976039ba1f73ee36cadb62fe625"
