@@ -1,0 +1,12 @@
+name = "tretackshop-5.2.1--1.21.1"
+filename = "tretackshop-5.2.1--1.21.1.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha256"
+hash = "2fbe56723a575ade91ffcc4b295015d103725f69d1e01a060270ca74a5a13c6f"
+
+[update.curseforge]
+file-id = 9260271
+project-id = 923263
