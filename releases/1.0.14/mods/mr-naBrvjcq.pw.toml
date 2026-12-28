@@ -1,0 +1,12 @@
+name = "filters-neoforge-1.1.0+1.21.1"
+filename = "filters-neoforge-1.1.0+1.21.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/naBrvjcq/versions/2cl6DiUN/filters-neoforge-1.1.0%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "0c2d9d6f85fd3159a400fae9be8dcd522dab45bc77bc3b16e11dc59729fb9552e563c94e3979d7a324c747cd0d381537d107aef322915189c6f5072035727592"
+
+[update.modrinth]
+mod-id = "naBrvjcq"
+version = "2cl6DiUN"

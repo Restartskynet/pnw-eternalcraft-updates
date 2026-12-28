@@ -1,0 +1,12 @@
+name = "YungsBetterMineshafts-1.21.1-NeoForge-5.1.1"
+filename = "YungsBetterMineshafts-1.21.1-NeoForge-5.1.1.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha256"
+hash = "5625930dfb3240820d6e4ecf55fff0c39f70ce782fad117a4d418251184c7be0"
+
+[update.curseforge]
+file-id = 5812193
+project-id = 1015096
