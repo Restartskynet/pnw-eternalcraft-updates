@@ -1,0 +1,12 @@
+name = "worldweaver-21.0.32"
+filename = "worldweaver-21.0.32.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha512"
+hash = "2e5c6d4ad688e67e34718b81d61d1d680a3b5a651345e985669c8d91f0fe3b11161ef36eff113499beb39cae3f69f01b0608ad560a74f95786500145293290c6"
+
+[update.curseforge]
+file-id = 9750251
+project-id = 1422284

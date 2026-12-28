@@ -1,0 +1,12 @@
+name = "swemaddendum-1.0.1--1.21.1"
+filename = "swemaddendum-1.0.1--1.21.1.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha256"
+hash = "da2948d8f0467cac6d22a9a430ac7ea77b35c45db7ec5cc3739a113b863ca6b5"
+
+[update.curseforge]
+file-id = 8932512
+project-id = 1164205
