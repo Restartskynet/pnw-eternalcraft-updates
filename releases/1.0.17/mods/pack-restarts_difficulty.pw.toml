@@ -1,0 +1,8 @@
+name = "restarts_difficulty-0.18.20"
+filename = "restarts_difficulty-0.18.20.jar"
+side = "both"
+
+[download]
+url = "https://github.com/Restartskynet/pnw-eternalcraft-updates/releases/download/assets-1.0.17/restarts_difficulty-0.18.20.jar"
+hash-format = "sha512"
+hash = "fbcfa52b8ad816f88511e4cc9078efc2068977f6a588191f94be70a36584d62e8a2676e02467aae7e06f698c125d263ebc68424a697713b519e85879b6266cb3"

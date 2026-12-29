@@ -1,0 +1,12 @@
+name = "jupiter-2.3.6-1.21.1-neoforge"
+filename = "jupiter-2.3.6-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha256"
+hash = "9eb66f3f45e3193e4e1dfc26bdf881c2a5424e7c16956d6d4d06eb1cd12b30d3"
+
+[update.curseforge]
+file-id = 7704602
+project-id = 1072905

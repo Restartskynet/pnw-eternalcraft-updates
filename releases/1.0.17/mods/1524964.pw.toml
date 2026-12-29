@@ -1,0 +1,12 @@
+name = "BushierFlowers-NeoForge-1.21.1-v1.1.0"
+filename = "BushierFlowers-NeoForge-1.21.1-v1.1.0.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha256"
+hash = "6c6b4d9572fd99bb27ca26e2d4e37739f16c933a23a7a2194d418a2b00a1a6bd"
+
+[update.curseforge]
+file-id = 9201729
+project-id = 1524964
