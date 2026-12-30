@@ -1,0 +1,12 @@
+name = "weatherglass-0.6.2-1.21.1-neoforge"
+filename = "weatherglass-0.6.2-1.21.1-neoforge.jar"
+side = "client"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha256"
+hash = "8f6e2d94f55faf7ae29483454a1743ad977a71c46834626a89498d0c71f4d5e8"
+
+[update.curseforge]
+file-id = 9613334
+project-id = 1757481

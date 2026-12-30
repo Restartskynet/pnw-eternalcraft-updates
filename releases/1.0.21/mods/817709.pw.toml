@@ -1,0 +1,12 @@
+name = "integrated_api-neoforge-1.21.1-1.10.0"
+filename = "integrated_api-neoforge-1.21.1-1.10.0.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha256"
+hash = "8480e2e224036e9a29f42583d4ef2b71e9cf1d9a6f38e812fdd362f328f22b70"
+
+[update.curseforge]
+file-id = 9804296
+project-id = 817709
