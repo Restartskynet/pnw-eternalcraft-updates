@@ -1,0 +1,12 @@
+name = "swem-1.21.1-1.6.14"
+filename = "swem-1.21.1-1.6.14.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha256"
+hash = "147332edde5cdf7ad5ad5248d61d93e2c7c36982ed2f581353895a104ffbc852"
+
+[update.curseforge]
+file-id = 9156395
+project-id = 582697
