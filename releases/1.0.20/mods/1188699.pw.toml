@@ -1,0 +1,12 @@
+name = "apothic_compats-0.2.6.1"
+filename = "apothic_compats-0.2.6.1.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha256"
+hash = "078b1a1c5739a916abd555c18b736e7ff25622ea45ff9e5d2727feade4d17d2a"
+
+[update.curseforge]
+file-id = 9620253
+project-id = 1188699

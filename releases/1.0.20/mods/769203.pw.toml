@@ -1,0 +1,12 @@
+name = "Oreganized 5.4.5+mc1.21.1"
+filename = "Oreganized 5.4.5+mc1.21.1.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha512"
+hash = "dbdce794fd577d70bdf231c69d071731ff234c829eebf01c2b06ec36127603eef4a77f2756a55ff1cae05858dbd6d18893ba9dc6975d845c428972bc87d4effb"
+
+[update.curseforge]
+file-id = 9595241
+project-id = 769203
