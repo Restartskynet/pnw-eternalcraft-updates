@@ -1,0 +1,8 @@
+name = "restarts_liminal_origins-0.33.18"
+filename = "restarts_liminal_origins-0.33.18.jar"
+side = "both"
+
+[download]
+url = "https://github.com/Restartskynet/pnw-eternalcraft-updates/releases/download/assets-1.0.24/restarts_liminal_origins-0.33.18.jar"
+hash-format = "sha512"
+hash = "f1c321011193ec89d9a03a3a0dcab0b8c53c8dbcd231289a9f8df76bb28112fafdb3baca3023123240e458140ca5dff2da5ad8377ee86f9f818afb9e544b3915"

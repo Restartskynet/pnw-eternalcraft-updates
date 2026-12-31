@@ -1,0 +1,12 @@
+name = "visual_keybinder-1.21.1-0.1.13-neoforge"
+filename = "visual_keybinder-1.21.1-0.1.13-neoforge.jar"
+side = "client"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha256"
+hash = "e6d5e7deb72c16fecb46e49d5fd03949ae58b4a0b34fa1279bd94b36fbf0c167"
+
+[update.curseforge]
+file-id = 8055151
+project-id = 1020759
