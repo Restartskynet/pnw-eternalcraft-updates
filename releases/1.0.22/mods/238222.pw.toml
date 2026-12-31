@@ -1,0 +1,12 @@
+name = "jei-1.21.1-neoforge-19.70.0.469"
+filename = "jei-1.21.1-neoforge-19.70.0.469.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha256"
+hash = "9ab82d9bdbc8d9a08b80bc2023e1d886f6335b92f937d3afac878c9ea995dc33"
+
+[update.curseforge]
+file-id = 9393327
+project-id = 238222

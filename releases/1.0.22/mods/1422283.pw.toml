@@ -1,0 +1,12 @@
+name = "bclib-21.0.30"
+filename = "bclib-21.0.30.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha512"
+hash = "d7200f2d9b1abc774b589499d38096a5264c4195606774e986f03ffc98e84328d91cfaf8c3d9d63f81c72634fbd3879257d76c8ef7c1d7b3a38a1160454a70a2"
+
+[update.curseforge]
+file-id = 9750272
+project-id = 1422283
